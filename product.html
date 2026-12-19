@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chi Tiết Sản Phẩm — ROCKY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="has-mobile-cta">
+  <div id="site-header-mount"></div>
+
+  <main class="container">
+    <nav class="breadcrumb" id="pdp-breadcrumb"></nav>
+
+    <!-- 2 cột 50/50 Desktop -->
+    <section class="pdp-layout" id="pdp-main"></section>
+
+    <!-- 3 Tab ngang: Mô tả / Dịch vụ / Bảo quản -->
+    <section class="pdp-tabs-section">
+      <div class="tab-nav">
+        <button type="button" class="tab-btn active" data-tab="desc">Mô tả sản phẩm</button>
+        <button type="button" class="tab-btn" data-tab="service">Dịch vụ & Đổi trả</button>
+        <button type="button" class="tab-btn" data-tab="care">Hướng dẫn bảo quản</button>
+      </div>
+      <div class="tab-panel active" id="tab-desc"></div>
+      <div class="tab-panel" id="tab-service">
+        <ul style="line-height:1.8;padding-left:18px;margin:0;">
+          <li><strong>Miễn phí vận chuyển toàn quốc</strong> cho đơn hàng từ 500,000₫.</li>
+          <li><strong>Đổi trả linh hoạt trong 15 ngày</strong> kể từ ngày nhận hàng (còn nguyên tem mác).</li>
+          <li><strong>Hỗ trợ chỉnh sửa số đo cơ bản</strong> tại hệ thống cửa hàng ROCKY.</li>
+          <li>Được kiểm tra sản phẩm trước khi thanh toán (COD).</li>
+        </ul>
+      </div>
+      <div class="tab-panel" id="tab-care"></div>
+    </section>
+
+    <!-- Khối Đánh giá + Thước đo độ vừa vặn -->
+    <section class="pdp-tabs-section" id="pdp-reviews-section">
+      <h2 class="section-title" style="margin-bottom:18px;">Khách Hàng Đánh Giá</h2>
+      <div class="fit-meter-card">
+        <div style="font-family:var(--font-heading);font-size:12px;font-weight:700;text-transform:uppercase;">Đánh giá độ vừa vặn (Fit Meter)</div>
+        <div class="fit-scale-bar"><div class="fit-scale-marker"></div></div>
+        <div class="fit-scale-labels">
+          <span>Hơi nhỏ</span>
+          <strong style="color:var(--brand-primary)">Đúng với kích thước</strong>
+          <span>Hơi rộng</span>
+        </div>
+      </div>
+      <div id="reviews-list" style="display:grid;gap:14px;max-width:780px;"></div>
+    </section>
+
+    <!-- 2 Dải Gợi ý: Sản phẩm mua cùng / Sản phẩm tương tự -->
+    <section class="home-section" style="padding-top:20px;">
+      <div class="section-header">
+        <h2 class="section-title">Sản Phẩm Mua Cùng & Tương Tự</h2>
+        <a href="collections.html" class="section-more">Xem thêm →</a>
+      </div>
+      <div class="collection-grid cols-4" id="pdp-related-grid"></div>
+    </section>
+  </main>
+
+  <!-- Sticky Bottom CTA Bar cho Mobile -->
+  <div class="mobile-sticky-cta">
+    <button type="button" class="btn btn-outline" id="mob-add-cart">Thêm vào giỏ</button>
+    <button type="button" class="btn btn-dark" id="mob-buy-now">Mua ngay</button>
+  </div>
+
+  <!-- Modal Bảng Hướng Dẫn Chọn Size (Lightbox) -->
+  <div class="modal-overlay" id="size-guide-modal" role="dialog" aria-modal="true" aria-label="Hướng dẫn chọn size Rocky">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+        <h3 class="drawer-title">HƯỚNG DẪN CHỌN SIZE ROCKY</h3>
+        <button type="button" class="icon-btn" data-close-modal>✕</button>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-size:13px;text-align:center;">
+        <thead>
+          <tr style="background:var(--brand-surface);font-family:var(--font-heading);">
+            <th style="padding:10px;border:1px solid var(--border-default);">Size</th>
+            <th style="padding:10px;border:1px solid var(--border-default);">Chiều cao (cm)</th>
+            <th style="padding:10px;border:1px solid var(--border-default);">Cân nặng (kg)</th>
+            <th style="padding:10px;border:1px solid var(--border-default);">Ngực / Eo / Mông (cm)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td style="padding:9px;border:1px solid var(--border-default);font-weight:700;">S</td><td style="border:1px solid var(--border-default);">152 – 160</td><td style="border:1px solid var(--border-default);">42 – 48</td><td style="border:1px solid var(--border-default);">82 / 64 / 88</td></tr>
+          <tr><td style="padding:9px;border:1px solid var(--border-default);font-weight:700;">M</td><td style="border:1px solid var(--border-default);">156 – 165</td><td style="border:1px solid var(--border-default);">49 – 54</td><td style="border:1px solid var(--border-default);">86 / 68 / 92</td></tr>
+          <tr><td style="padding:9px;border:1px solid var(--border-default);font-weight:700;">L</td><td style="border:1px solid var(--border-default);">160 – 168</td><td style="border:1px solid var(--border-default);">55 – 60</td><td style="border:1px solid var(--border-default);">90 / 72 / 96</td></tr>
+          <tr><td style="padding:9px;border:1px solid var(--border-default);font-weight:700;">XL</td><td style="border:1px solid var(--border-default);">162 – 172</td><td style="border:1px solid var(--border-default);">61 – 66</td><td style="border:1px solid var(--border-default);">94 / 76 / 100</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:12px;color:var(--text-secondary);margin-top:12px;">* Sai số đo thủ công ±1–2cm. Nếu số đo nằm giữa 2 size, hãy chọn lớn hơn 1 size để mặc thoải mái.</p>
+    </div>
+  </div>
+
+  <!-- Modal Kiểm Tra Tồn Kho Cửa Hàng (như OLV) -->
+  <div class="modal-overlay" id="store-stock-modal" role="dialog" aria-modal="true" aria-label="Cửa hàng còn sản phẩm">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h3 class="drawer-title">CỬA HÀNG CÒN SẢN PHẨM</h3>
+        <button type="button" class="icon-btn" data-close-modal>✕</button>
+      </div>
+      <div id="store-stock-meta" style="font-size:13px;color:var(--text-secondary);margin-bottom:12px;"></div>
+      <select id="store-city-filter" class="sort-select" style="width:100%;margin-bottom:14px;">
+        <option value="all">Tất cả tỉnh / thành phố</option>
+        <option value="Hồ Chí Minh">Hồ Chí Minh</option>
+        <option value="Hà Nội">Hà Nội</option>
+        <option value="Đà Nẵng">Đà Nẵng</option>
+      </select>
+      <div id="store-stock-list"></div>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const id = new URLSearchParams(window.location.search).get('id') || 'rk-001';
+      const product = ROCKY_DATA.products.find(p => p.id === id) || ROCKY_DATA.products[0];
+      ROCKY_APP.trackRecent(product.id);
+      document.title = `${product.name} — ROCKY`;
+
+      let selectedSize = null;
+      let selectedColor = product.colors[0].name;
+      let qty = 1;
+
+      document.getElementById('pdp-breadcrumb').innerHTML = `
+        <a href="index.html">Trang chủ</a><span>/</span>
+        <a href="collections.html?cat=${product.category}">${product.categoryName}</a><span>/</span>
+        <span style="color:var(--text-primary);font-weight:600;">${product.name}</span>
+      `;
+
+      const points = Math.round(product.price * 0.05);
+      const discountPct = product.oldPrice ? Math.round((1 - product.price / product.oldPrice) * 100) : 0;
+
+      document.getElementById('pdp-main').innerHTML = `
+        <div class="pdp-gallery">
+          <div class="pdp-thumbs" id="pdp-thumbs">
+            ${product.images.map((img, i) => `
+              <button type="button" class="pdp-thumb ${i === 0 ? 'active' : ''}" data-img="${img}">
+                <img src="${img}" alt="${product.name} góc ${i + 1}" />
+              </button>
+            `).join('')}
+          </div>
+          <div class="pdp-main-photo" id="pdp-zoom-box">
+            <img src="${product.images[0]}" alt="${product.name}" id="pdp-main-img" />
+            <span class="zoom-hint">Di chuột để soi chất liệu</span>
+          </div>
+        </div>
+
+        <div class="pdp-info">
+          <div>
+            <h1 class="pdp-title">${product.name}</h1>
+            <div class="pdp-meta-row" style="margin-top:8px;">
+              <span>SKU: <strong>${product.sku}</strong></span>
+              <span>|</span>
+              <a href="#pdp-reviews-section"><span class="star-rating">★ ${product.rating}</span> (${product.reviewCount} đánh giá)</a>
+              <span>|</span>
+              <span>Đã bán <strong>${product.sold}</strong></span>
+            </div>
+          </div>
+
+          <div class="pdp-price-box">
+            <span class="pdp-price-now">${ROCKY_APP.formatMoney(product.price)}</span>
+            ${product.oldPrice ? `<span class="pdp-price-old">${ROCKY_APP.formatMoney(product.oldPrice)}</span>` : ''}
+            ${discountPct ? `<span class="badge badge-sale">-${discountPct}%</span>` : ''}
+          </div>
+
+          <div class="pdp-reward-box">
+            <span>✦</span>
+            <span>Nhận ngay <strong>+${points.toLocaleString('vi-VN')} điểm thành viên</strong> khi mua sản phẩm này</span>
+          </div>
+
+          <!-- Chọn kích cỡ -->
+          <div>
+            <div class="option-header">
+              <span class="option-label">Kích cỡ: <strong id="chosen-size-label" style="color:var(--brand-primary)">Chưa chọn</strong></span>
+              <button type="button" class="size-guide-link" id="open-size-guide">Hướng dẫn lựa size</button>
+            </div>
+            <div class="size-grid" id="pdp-size-grid">
+              ${product.sizes.map(s => `
+                <button type="button" class="size-btn" ${!s.inStock ? 'disabled' : ''} data-pdp-size="${s.label}">${s.label}</button>
+              `).join('')}
+            </div>
+            <div class="inline-error" id="size-error-msg">Bạn vui lòng chọn Kích thước trước khi thêm vào giỏ!</div>
+          </div>
+
+          <!-- Chọn màu sắc -->
+          <div>
+            <div class="option-header">
+              <span class="option-label">Màu sắc: <strong id="chosen-color-label">${selectedColor}</strong></span>
+            </div>
+            <div class="product-swatches">
+              ${product.colors.map((c, idx) => `
+                <button type="button" class="swatch-dot ${idx === 0 ? 'active' : ''}"
+                  style="width:28px;height:28px;background-color:${c.hex}"
+                  data-pdp-color="${c.name}" data-pdp-img="${c.img}" title="${c.name}"></button>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Số lượng -->
+          <div>
+            <div class="option-header"><span class="option-label">Số lượng</span></div>
+            <div class="qty-control">
+              <button type="button" id="qty-minus">−</button>
+              <span id="qty-value">1</span>
+              <button type="button" id="qty-plus">+</button>
+            </div>
+          </div>
+
+          <div class="promo-mini-banner">
+            <span>🎁 Nhập mã <strong>ROCKY10</strong> giảm thêm 10% tại giỏ hàng</span>
+            <a href="lookbook.html#promos" style="color:var(--brand-primary);text-decoration:underline;">Xem ưu đãi ›</a>
+          </div>
+
+          <!-- 2 nút CTA ngang hàng -->
+          <div class="pdp-cta-row">
+            <button type="button" class="btn btn-outline" id="pdp-add-cart">Thêm vào giỏ</button>
+            <button type="button" class="btn btn-dark" id="pdp-buy-now">Mua ngay</button>
+          </div>
+
+          <div class="pdp-usp-list">
+            <div>✓ Miễn phí ship đơn từ 500k</div>
+            <div>✓ Đổi trả miễn phí 15 ngày</div>
+            <div>✓ Kiểm tra hàng khi nhận</div>
+            <div>✓ Hỗ trợ sửa số đo tại shop</div>
+          </div>
+
+          <button type="button" class="btn btn-outline-dark store-stock-btn" id="open-store-stock">
+            <span>Xem cửa hàng còn sản phẩm</span>
+            <span>→</span>
+          </button>
+        </div>
+      `;
+
+      // Zoom soi chi tiết vải khi di chuột (Desktop)
+      const zoomBox = document.getElementById('pdp-zoom-box');
+      const mainImg = document.getElementById('pdp-main-img');
+      zoomBox.addEventListener('mousemove', (e) => {
+        const rect = zoomBox.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width) * 100;
+        const y = ((e.clientY - rect.top) / rect.height) * 100;
+        mainImg.style.transformOrigin = `${x}% ${y}%`;
+        mainImg.style.transform = 'scale(1.65)';
+      });
+      zoomBox.addEventListener('mouseleave', () => {
+        mainImg.style.transform = 'scale(1)';
+      });
+
+      // Click thumbnail đổi ảnh chính
+      document.getElementById('pdp-thumbs').addEventListener('click', (e) => {
+        const btn = e.target.closest('.pdp-thumb');
+        if (!btn) return;
+        document.querySelectorAll('.pdp-thumb').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        mainImg.src = btn.dataset.img;
+      });
+
+      // Chọn Size
+      document.getElementById('pdp-size-grid').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-pdp-size]');
+        if (!btn || btn.disabled) return;
+        document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        selectedSize = btn.dataset.pdpSize;
+        document.getElementById('chosen-size-label').textContent = selectedSize;
+        document.getElementById('size-error-msg').classList.remove('visible');
+      });
+
+      // Chọn Màu
+      document.querySelectorAll('[data-pdp-color]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-pdp-color]').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          selectedColor = btn.dataset.pdpColor;
+          document.getElementById('chosen-color-label').textContent = selectedColor;
+          if (btn.dataset.pdpImg) mainImg.src = btn.dataset.pdpImg;
+        });
+      });
+
+      // Số lượng
+      document.getElementById('qty-minus').addEventListener('click', () => {
+        qty = Math.max(1, qty - 1);
+        document.getElementById('qty-value').textContent = qty;
+      });
+      document.getElementById('qty-plus').addEventListener('click', () => {
+        qty = Math.min(10, qty + 1);
+        document.getElementById('qty-value').textContent = qty;
+      });
+
+      function handlePurchase(goCart) {
+        if (!selectedSize) {
+          const err = document.getElementById('size-error-msg');
+          err.classList.add('visible');
+          document.getElementById('pdp-size-grid').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+        ROCKY_APP.addToCart(product.id, selectedSize, selectedColor, qty, !goCart);
+        if (goCart) window.location.href = 'cart.html';
+      }
+
+      document.getElementById('pdp-add-cart').addEventListener('click', () => handlePurchase(false));
+      document.getElementById('pdp-buy-now').addEventListener('click', () => handlePurchase(true));
+      document.getElementById('mob-add-cart').addEventListener('click', () => handlePurchase(false));
+      document.getElementById('mob-buy-now').addEventListener('click', () => handlePurchase(true));
+
+      // Tab nội dung
+      document.getElementById('tab-desc').innerHTML = `
+        <p style="margin-top:0;">${product.description}</p>
+        <p><strong>Chất liệu:</strong> ${product.material}</p>
+        <p><strong>Màu sắc:</strong> ${product.colors.map(c => c.name).join(', ')}</p>
+      `;
+      document.getElementById('tab-care').innerHTML = `<p style="margin-top:0;">${product.care}</p>`;
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+          document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+          btn.classList.add('active');
+          document.getElementById(`tab-${btn.dataset.tab}`).classList.add('active');
+        });
+      });
+
+      // Reviews
+      document.getElementById('reviews-list').innerHTML = ROCKY_DATA.reviews.map(r => `
+        <div style="border:1px solid var(--border-default);border-radius:8px;padding:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong>${r.author}</strong>
+            <span style="font-size:12px;color:var(--text-secondary);">${r.date}</span>
+          </div>
+          <div style="font-size:12px;margin-bottom:8px;">
+            <span class="star-rating">${'★'.repeat(r.rating)}</span>
+            <span style="color:var(--text-secondary);margin-left:8px;">${r.variant} • Độ vừa: <strong>${r.fit}</strong></span>
+          </div>
+          <p style="margin:0;font-size:13px;">${r.comment}</p>
+        </div>
+      `).join('');
+
+      // Sản phẩm tương tự
+      const related = ROCKY_DATA.products.filter(p => p.id !== product.id).slice(0, 4);
+      document.getElementById('pdp-related-grid').innerHTML = related.map(p => ROCKY_APP.renderProductCard(p)).join('');
+
+      // Modals
+      function openModal(id) { document.getElementById(id).classList.add('open'); }
+      function closeModals() { document.querySelectorAll('.modal-overlay.open').forEach(m => m.classList.remove('open')); }
+
+      document.getElementById('open-size-guide').addEventListener('click', () => openModal('size-guide-modal'));
+
+      function renderStores(city) {
+        const list = city === 'all' ? ROCKY_DATA.stores : ROCKY_DATA.stores.filter(s => s.city === city);
+        document.getElementById('store-stock-list').innerHTML = list.map(s => `
+          <div class="store-card">
+            <div>
+              <div style="font-family:var(--font-heading);font-weight:700;font-size:13px;">${s.name}</div>
+              <div style="font-size:12px;color:var(--text-secondary);margin-top:3px;">${s.address}</div>
+              <div style="font-size:12px;color:var(--text-secondary);">SĐT: ${s.phone} • ${s.hours}</div>
+            </div>
+            <span class="badge" style="background:${s.status === 'Còn hàng' ? 'var(--success)' : 'var(--warning)'};flex-shrink:0;">${s.status}</span>
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('open-store-stock').addEventListener('click', () => {
+        document.getElementById('store-stock-meta').innerHTML = `Mã SKU: <strong>${product.sku}${selectedSize || ''}</strong> • Màu: <strong>${selectedColor}</strong>`;
+        renderStores('all');
+        openModal('store-stock-modal');
+      });
+
+      document.getElementById('store-city-filter').addEventListener('change', (e) => renderStores(e.target.value));
+      document.querySelectorAll('[data-close-modal]').forEach(b => b.addEventListener('click', closeModals));
+      document.querySelectorAll('.modal-overlay').forEach(ov => {
+        ov.addEventListener('click', (e) => { if (e.target === ov) closeModals(); });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bộ Sưu Tập & Khuyến Mãi — ROCKY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main class="container">
+    <nav class="breadcrumb">
+      <a href="index.html">Trang chủ</a><span>/</span>
+      <span style="color:var(--text-primary);font-weight:600;">Bộ sưu tập & Lookbook</span>
+    </nav>
+
+    <h1 class="page-heading">BỘ SƯU TẬP CỦA ROCKY</h1>
+
+    <div id="lookbook-sections"></div>
+
+    <!-- Khối Chương trình Khuyến mãi -->
+    <section id="promos" class="home-section" style="padding-top:16px;">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Chương Trình Khuyến Mãi Đang Diễn Ra</h2>
+          <p class="section-subtitle">Ưu đãi độc quyền khi mua sắm tại website chính thức ROCKY</p>
+        </div>
+      </div>
+      <div class="split-banner-grid" style="gap:18px;">
+        <a href="collections.html?cat=sale" class="split-banner-item" style="height:360px;border-radius:12px;">
+          <img src="assets/images/prod-4.jpg" alt="Sale up to 50%" />
+          <div class="split-banner-overlay">
+            <span class="split-banner-tag">ONLINE EXCLUSIVE</span>
+            <h3 class="split-banner-title">CLEARANCE SALE UP TO 50%</h3>
+            <span class="split-banner-link">Mua ngay →</span>
+          </div>
+        </a>
+        <a href="collections.html?cat=new-arrival" class="split-banner-item" style="height:360px;border-radius:12px;">
+          <img src="assets/images/prod-1.jpg" alt="Mã giảm giá thành viên" />
+          <div class="split-banner-overlay">
+            <span class="split-banner-tag">VOUCHER CODE: ROCKY10</span>
+            <h3 class="split-banner-title">GIẢM THÊM 10% ĐƠN HÀNG MỚI</h3>
+            <span class="split-banner-link">Áp dụng ngay →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('lookbook-sections').innerHTML = ROCKY_DATA.collections.map(col => {
+        const items = ROCKY_DATA.products.filter(p => p.collection === col.id);
+        return `
+          <section class="lookbook-block">
+            <div class="lookbook-hero">
+              <img src="${col.heroImage}" alt="${col.name}" loading="lazy" />
+              <div class="lookbook-hero-caption">
+                <span class="split-banner-tag">${col.season}</span>
+                <h2 style="font-family:var(--font-editorial);font-size:36px;margin:0 0 10px;">${col.name}</h2>
+                <p style="margin:0 0 20px;font-size:14px;opacity:0.94;">${col.desc}</p>
+                <a href="collections.html?col=${col.id}" class="btn hero-cta" style="width:fit-content;">Khám phá BST ${col.name} →</a>
+              </div>
+            </div>
+            <div class="collection-grid cols-4" style="margin-bottom:0;">
+              ${items.map(p => ROCKY_APP.renderProductCard(p)).join('')}
+            </div>
+          </section>
+        `;
+      }).join('');
+    });
+  </script>
+</body>
+</html>

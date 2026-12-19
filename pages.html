@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thông Tin Thương Hiệu — ROCKY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main class="container">
+    <nav class="breadcrumb">
+      <a href="index.html">Trang chủ</a><span>/</span>
+      <span id="page-crumb" style="color:var(--text-primary);font-weight:600;">Về Rocky</span>
+    </nav>
+
+    <div class="content-tabs-layout">
+      <aside class="side-menu-list" id="side-menu">
+        <a href="pages.html?p=about" class="side-menu-link" data-page="about">Về thương hiệu Rocky</a>
+        <a href="pages.html?p=stores" class="side-menu-link" data-page="stores">Hệ thống cửa hàng</a>
+        <a href="pages.html?p=policies" class="side-menu-link" data-page="policies">Chính sách khách hàng</a>
+        <a href="pages.html?p=contact" class="side-menu-link" data-page="contact">Liên hệ & Hỗ trợ</a>
+        <a href="pages.html?p=account" class="side-menu-link" data-page="account">Tài khoản thành viên</a>
+        <a href="pages.html?p=wishlist" class="side-menu-link" data-page="wishlist">Sản phẩm yêu thích</a>
+      </aside>
+
+      <section id="page-content"></section>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const p = new URLSearchParams(window.location.search).get('p') || 'about';
+      document.querySelectorAll('#side-menu .side-menu-link').forEach(a => {
+        a.classList.toggle('active', a.dataset.page === p);
+      });
+
+      const content = document.getElementById('page-content');
+      const crumb = document.getElementById('page-crumb');
+
+      if (p === 'about') {
+        crumb.textContent = 'Về thương hiệu Rocky';
+        content.innerHTML = `
+          <h1 class="page-heading">VỀ THƯƠNG HIỆU ROCKY</h1>
+          <img src="assets/images/hero-1.jpg" alt="Về Rocky" style="width:100%;border-radius:12px;margin-bottom:24px;max-height:420px;object-fit:cover;" />
+          <p style="font-size:15px;line-height:1.8;"><strong>ROCKY</strong> được sinh ra với mong muốn mang đến những thiết kế thời trang tối giản, hiện đại và giàu tính ứng dụng cho mỗi ngày. Chúng tôi đặt trọn tâm huyết vào từng đường cắt phom dáng và lựa chọn chất liệu tự nhiên mềm nhẹ như Linen, Lụa Tencel, Cotton cao cấp.</p>
+          <p style="font-size:15px;line-height:1.8;">Từ môi trường công sở thanh lịch đến những buổi cà phê dạo phố cuối tuần hay tiệc nhẹ buổi tối, mỗi bộ trang phục từ ROCKY đều giúp bạn luôn tự tin và thoải mái là chính mình.</p>
+        `;
+      } else if (p === 'stores') {
+        crumb.textContent = 'Hệ thống cửa hàng';
+        content.innerHTML = `
+          <h1 class="page-heading">HỆ THỐNG CỬA HÀNG ROCKY</h1>
+          ${ROCKY_DATA.stores.map(s => `
+            <div class="store-card">
+              <div>
+                <div style="font-family:var(--font-heading);font-weight:800;font-size:14px;">${s.name}</div>
+                <div style="font-size:13px;color:var(--text-secondary);margin-top:4px;">${s.address}</div>
+                <div style="font-size:13px;color:var(--text-secondary);">Hotline: <strong>${s.phone}</strong> • ${s.hours}</div>
+              </div>
+              <a href="tel:${s.phone.replace(/\s/g, '')}" class="btn btn-outline">Gọi cửa hàng</a>
+            </div>
+          `).join('')}
+        `;
+      } else if (p === 'policies') {
+        crumb.textContent = 'Chính sách khách hàng';
+        content.innerHTML = `
+          <h1 class="page-heading">CHÍNH SÁCH KHÁCH HÀNG</h1>
+          <div style="display:grid;gap:20px;">
+            <div style="padding:20px;border:1px solid var(--border-default);border-radius:8px;">
+              <h3 style="font-family:var(--font-heading);margin:0 0 8px;">1. Chính sách đổi / trả trong 15 ngày</h3>
+              <p style="margin:0;color:var(--text-secondary);">Khách hàng được đổi size, đổi mẫu hoặc hoàn trả trong vòng 15 ngày kể từ ngày nhận hàng với điều kiện sản phẩm còn nguyên tem mác, chưa qua giặt tẩy.</p>
+            </div>
+            <div style="padding:20px;border:1px solid var(--border-default);border-radius:8px;">
+              <h3 style="font-family:var(--font-heading);margin:0 0 8px;">2. Chính sách giao hàng & Miễn phí vận chuyển</h3>
+              <p style="margin:0;color:var(--text-secondary);">Miễn phí giao hàng toàn quốc cho mọi đơn từ 500,000₫. Nội thành giao nhanh 1–2 ngày, tỉnh thành khác 2–4 ngày làm việc.</p>
+            </div>
+            <div style="padding:20px;border:1px solid var(--border-default);border-radius:8px;">
+              <h3 style="font-family:var(--font-heading);margin:0 0 8px;">3. Chính sách tích điểm 5% thành viên</h3>
+              <p style="margin:0;color:var(--text-secondary);">Mỗi đơn hàng thành công được tích ngay 5% giá trị thành điểm thưởng quy đổi trực tiếp cho lần mua kế tiếp.</p>
+            </div>
+          </div>
+        `;
+      } else if (p === 'contact') {
+        crumb.textContent = 'Liên hệ & Hỗ trợ';
+        content.innerHTML = `
+          <h1 class="page-heading">LIÊN HỆ VỚI ROCKY</h1>
+          <p style="color:var(--text-secondary);margin-bottom:20px;">Đội ngũ CSKH của ROCKY luôn sẵn sàng hỗ trợ bạn từ 09:00 – 22:00 hàng ngày.</p>
+          <form id="contact-form" style="display:grid;gap:14px;max-width:520px;">
+            <input type="text" required placeholder="Họ và tên của bạn" style="height:42px;padding:0 14px;border:1px solid var(--border-default);border-radius:4px;" />
+            <input type="tel" required placeholder="Số điện thoại" style="height:42px;padding:0 14px;border:1px solid var(--border-default);border-radius:4px;" />
+            <textarea rows="4" required placeholder="Nội dung cần tư vấn (chọn size, đơn hàng, hợp tác...)" style="padding:12px 14px;border:1px solid var(--border-default);border-radius:4px;"></textarea>
+            <button type="submit" class="btn btn-dark" style="width:fit-content;">Gửi yêu cầu hỗ trợ</button>
+          </form>
+        `;
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          e.target.reset();
+          ROCKY_APP.showSimpleToast('Đã gửi thông tin liên hệ! ROCKY sẽ phản hồi bạn sớm nhất.');
+        });
+      } else if (p === 'account') {
+        crumb.textContent = 'Tài khoản thành viên';
+        content.innerHTML = `
+          <h1 class="page-heading">ĐĂNG NHẬP / ĐĂNG KÝ</h1>
+          <form id="login-form" style="max-width:420px;display:grid;gap:14px;padding:24px;border:1px solid var(--border-default);border-radius:8px;">
+            <input type="email" required placeholder="Email hoặc Số điện thoại" style="height:42px;padding:0 14px;border:1px solid var(--border-default);border-radius:4px;" />
+            <input type="password" required placeholder="Mật khẩu" style="height:42px;padding:0 14px;border:1px solid var(--border-default);border-radius:4px;" />
+            <button type="submit" class="btn btn-dark" style="height:44px;">Đăng nhập</button>
+            <button type="button" class="btn btn-outline-dark" onclick="ROCKY_APP.showSimpleToast('Tính năng Đăng nhập nhanh Facebook / Google')">Đăng nhập với Google / Facebook</button>
+          </form>
+        `;
+        document.getElementById('login-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          ROCKY_APP.showSimpleToast('Đăng nhập demo thành công!');
+        });
+      } else if (p === 'wishlist') {
+        crumb.textContent = 'Sản phẩm yêu thích';
+        const ids = ROCKY_APP.getWishlist();
+        const items = ROCKY_DATA.products.filter(item => ids.includes(item.id));
+        content.innerHTML = `
+          <h1 class="page-heading">SẢN PHẨM YÊU THÍCH (${items.length})</h1>
+          ${items.length
+            ? `<div class="collection-grid cols-4">${items.map(i => ROCKY_APP.renderProductCard(i)).join('')}</div>`
+            : `<p style="color:var(--text-secondary);">Bạn chưa lưu sản phẩm yêu thích nào. Hãy nhấn biểu tượng ♡ trên thẻ sản phẩm để lưu lại nhé!</p><a href="collections.html" class="btn btn-primary" style="margin-top:12px;">Xem sản phẩm ngay</a>`}
+        `;
+      }
+    });
+  </script>
+</body>
+</html>
