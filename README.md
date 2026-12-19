@@ -13,7 +13,7 @@ Bản demo website thương mại điện tử chân thật dành cho thương h
 4. **Phần 4 — Các Bộ Sưu Tập ROCKY Đang Có:** 4 BST tuyển chọn từ các folder sản phẩm khác nhau (`KITHYS × ROCKY`, `NOIR STITCH LAB`, `DIRTY EARTH & SHADOW`, `SIGNATURE TAG SERIES`) + thẻ `Tất Cả Bộ Sưu Tập →`.
 5. **Phần 5 — Sản phẩm Best Seller (Tự động chạy ngang):** Top 8 Best Sellers thực tế của ROCKY DENIM (`Wild Flare Cạp Trễ Vát V`, `Black Tag Wash Xanh`, `Brown Tag Trắng`, `Patchy Xếp Ly Tầng`, `Loe Y2K Trendy Đen`, `Forge Regular Unisex`, `Boy Thụng Cobalt Tracy`, `Shadow Vintage Flare`).
 6. **Phần 6 — Feedback Khách Hàng & KOL/KOC Daily (Tự động chạy ngang + Progress Bar):** 8 hình ảnh thực tế từ khách hàng & KOL/KOC, nhấn vào ảnh dẫn thẳng tới đúng mẫu quần/set đang mặc.
-7. **Phần 7 — Thông Tin Chân Trang (Footer 4 cột):** Logo ROCKY trắng, hệ thống điểm bán (Tân Định Q.1, Labid Studios Q.3, Aura Compound Đà Nẵng), chính sách, form ROCKY Insider, nút đổi 3 sắc độ Dark Tone và nút Liên hệ nổi.
+7. **Phần 7 — Thông Tin Chân Trang (Footer 4 cột):** Logo ROCKY trắng, địa chỉ `20/5E Nguyễn Thị Thảnh, Hóc Môn, HCM`, điểm bán (`@tandinh.compound`, `@fumaison.compound`, Tổ hợp Aura Compound Đà Nẵng), chính sách, form ROCKY Insider, nút đổi 3 sắc độ Dark Tone và nút Liên hệ nổi.
 
 ## Danh Mục Trang & Tài Liệu Trong Repo
 - `index.html` — Trang chủ 7 phần (Header Smart Sticky, Mega-menu, 3 khối tự chạy ngang)

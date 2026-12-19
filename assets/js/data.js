@@ -622,32 +622,32 @@ window.ROCKY_DATA = {
   stores: [
     {
       city: 'Hồ Chí Minh',
-      name: 'ROCKY DENIM — Tân Định Concept (Q.1)',
-      address: 'Khu vực Tân Định, Quận 1, TP. Hồ Chí Minh',
+      name: 'ROCKY DENIM × @tandinh.compound',
+      address: 'Tân Định Compound, TP. Hồ Chí Minh',
       phone: '090 123 4567',
       hours: '10:00 – 21:30 (Hàng ngày)',
       status: 'Còn hàng'
     },
     {
       city: 'Hồ Chí Minh',
-      name: 'ROCKY DENIM × LABID STUDIOS',
-      address: 'Trung tâm Quận 3, TP. Hồ Chí Minh',
-      phone: '090 123 4568',
+      name: 'ROCKY DENIM × @fumaison.compound',
+      address: 'Fu Maison Compound, TP. Hồ Chí Minh',
+      phone: '090 123 4567',
       hours: '10:00 – 21:30 (Hàng ngày)',
       status: 'Còn hàng'
     },
     {
       city: 'Đà Nẵng',
-      name: 'ROCKY DENIM × AURA COMPOUND',
+      name: 'ROCKY DENIM × Tổ hợp Aura Compound',
       address: 'Tổ hợp Aura Compound, TP. Đà Nẵng',
-      phone: '090 123 4569',
+      phone: '090 123 4567',
       hours: '09:30 – 22:00 (Hàng ngày)',
       status: 'Còn hàng'
     },
     {
       city: 'Online Studio',
-      name: 'Kho Online ROCKY DENIM (Giao nhanh 2h nội thành HCM)',
-      address: 'Đặt trực tiếp tại Website nhận ưu đãi -10% khách cũ (ROCKYBACK10)',
+      name: 'Trụ sở & Kho Online ROCKY DENIM',
+      address: '20/5E Nguyễn Thị Thảnh, Hóc Môn, TP. HCM',
       phone: '090 123 4567',
       hours: '08:30 – 22:00 (Hàng ngày)',
       status: 'Đủ size'

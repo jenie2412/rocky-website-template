@@ -406,10 +406,11 @@
               <div>
                 <h4 class="footer-title">LIÊN HỆ & KẾT NỐI</h4>
                 <ul class="footer-links">
-                  <li>TP.HCM: Tân Định Concept (Q.1) · Labid Studios (Q.3)</li>
-                  <li>Đà Nẵng: Tổ hợp Aura Compound</li>
+                  <li>Address: <span style="color:#fff;">20/5E Nguyễn Thị Thảnh, Hóc Môn, HCM</span></li>
                   <li>Hotline CSKH: <a href="tel:0901234567"><strong style="color:#fff;">090 123 4567</strong></a></li>
                   <li>Email: <a href="mailto:support@rockydenim.vn">support@rockydenim.vn</a></li>
+                  <li>Visit us HCM 👉🏻 <a href="https://www.instagram.com/tandinh.compound/" target="_blank" rel="noopener" style="color:#fff;font-weight:600;">@tandinh.compound</a> · <a href="https://www.instagram.com/fumaison.compound/" target="_blank" rel="noopener" style="color:#fff;font-weight:600;">@fumaison.compound</a></li>
+                  <li>Đà Nẵng: <span style="color:#fff;">Tổ hợp Aura Compound</span></li>
                 </ul>
                 <div class="social-row">
                   <a href="#facebook" class="social-circle" title="Facebook ROCKY">FB</a>
