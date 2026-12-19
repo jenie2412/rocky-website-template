@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Giỏ Hàng — ROCKY</title>
+  <title>Giỏ Hàng — ROCKY DENIM</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
@@ -15,17 +15,19 @@
   <main class="container">
     <nav class="breadcrumb">
       <a href="index.html">Trang chủ</a><span>/</span>
-      <span style="color:var(--text-primary);font-weight:600;">Giỏ hàng của bạn</span>
+      <span style="color:#fff;font-weight:600;">Giỏ hàng của bạn</span>
     </nav>
 
     <h1 class="page-heading">GIỎ HÀNG</h1>
 
     <div class="cart-layout" id="cart-page-container"></div>
 
-    <!-- Sản phẩm gợi ý mua thêm -->
     <section class="home-section" style="padding-top:16px;">
       <div class="section-header">
-        <h2 class="section-title">Có Thể Bạn Cũng Thích</h2>
+        <div>
+          <div class="section-kicker">YOU MAY ALSO LIKE</div>
+          <h2 class="section-title">Có Thể Bạn Cũng Thích</h2>
+        </div>
         <a href="collections.html" class="section-more">Xem tất cả →</a>
       </div>
       <div class="collection-grid cols-4" id="cart-upsell-grid"></div>
@@ -37,6 +39,7 @@
   <script src="assets/js/data.js"></script>
   <script src="assets/js/app.js"></script>
   <script>
+    let appliedCode = '';
     let appliedDiscountPct = 0;
 
     window.renderCartPage = function () {
@@ -45,9 +48,9 @@
 
       if (!cart.length) {
         container.innerHTML = `
-          <div style="grid-column:1/-1;text-align:center;padding:64px 20px;background:var(--bg-subtle);border-radius:12px;">
-            <h2 style="font-family:var(--font-heading);font-size:18px;margin:0 0 10px;">Giỏ hàng của bạn đang trống</h2>
-            <p style="color:var(--text-secondary);margin:0 0 22px;">Hãy khám phá các sản phẩm New Arrival và Best Seller từ ROCKY nhé!</p>
+          <div style="grid-column:1/-1;text-align:center;padding:64px 20px;background:var(--bg-elevated);border:1px solid var(--border-default);border-radius:8px;">
+            <h2 style="font-family:var(--font-display);font-size:20px;margin:0 0 10px;">GIỎ HÀNG CỦA BẠN ĐANG TRỐNG</h2>
+            <p style="color:var(--text-secondary);margin:0 0 22px;">Khám phá ngay các mẫu New Arrival & Top Best Sellers từ ROCKY DENIM.</p>
             <a href="collections.html" class="btn btn-primary">Tiếp tục mua sắm</a>
           </div>
         `;
@@ -56,24 +59,26 @@
 
       const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
       const discountAmt = Math.round(subtotal * appliedDiscountPct);
-      const total = subtotal - discountAmt;
+      const afterDiscount = subtotal - discountAmt;
       const threshold = ROCKY_DATA.freeshipThreshold;
-      const missing = Math.max(0, threshold - subtotal);
-      const pct = Math.min(100, (subtotal / threshold) * 100);
-      const points = Math.round(total * 0.05);
+      const freeByLoyalty = appliedCode === 'ROCKYBACK10' && subtotal >= 500000;
+      const missing = freeByLoyalty ? 0 : Math.max(0, threshold - subtotal);
+      const pct = freeByLoyalty ? 100 : Math.min(100, (subtotal / threshold) * 100);
+      const shipFee = missing === 0 ? 0 : 30000;
+      const points = Math.round(afterDiscount * 0.05);
 
       container.innerHTML = `
         <div>
           <div class="promo-mini-banner" style="margin-bottom:14px;">
-            <span>✨ Đăng ký thành viên ROCKY nhận ngay voucher 50,000₫ cho đơn đầu tiên</span>
-            <a href="pages.html?p=account" style="color:var(--brand-primary);text-decoration:underline;">Đăng ký ›</a>
+            <span>✦ <strong>THE RETURN CLUB:</strong> Khách cũ nhập mã <strong>ROCKYBACK10</strong> giảm ngay 10% + Freeship (đơn từ 500k)</span>
+            <button type="button" id="quick-apply-loyalty" style="color:#fff;text-decoration:underline;font-weight:700;white-space:nowrap;">Áp dụng ngay</button>
           </div>
 
           <div class="freeship-box">
             <div style="font-size:13px;font-weight:600;">
               ${missing > 0
-                ? `Mua thêm <strong style="color:var(--brand-primary)">${ROCKY_APP.formatMoney(missing)}</strong> để nhận <strong>Miễn phí vận chuyển</strong>`
-                : `<strong style="color:var(--success)">✓ Chúc mừng! Đơn hàng của bạn được Miễn phí vận chuyển</strong>`}
+                ? `Mua thêm <strong style="color:var(--price-sale)">${ROCKY_APP.formatMoney(missing)}</strong> để nhận <strong>Miễn phí vận chuyển</strong>`
+                : `<strong style="color:var(--success)">✓ Đơn hàng của bạn đã được Miễn phí vận chuyển toàn quốc!</strong>`}
             </div>
             <div class="freeship-bar"><div class="freeship-fill" style="width:${pct}%"></div></div>
           </div>
@@ -101,52 +106,65 @@
         </div>
 
         <aside class="cart-summary-card" id="checkout">
-          <h2 style="font-family:var(--font-heading);font-size:15px;font-weight:800;text-transform:uppercase;margin:0 0 16px;">Tóm Tắt Đơn Hàng</h2>
+          <h2 style="font-family:var(--font-heading);font-size:14px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;margin:0 0 16px;">Tóm Tắt Đơn Hàng</h2>
 
           <div style="display:flex;gap:8px;margin-bottom:14px;">
-            <input type="text" id="coupon-input" placeholder="Nhập mã giảm giá (vd: ROCKY10)" style="flex:1;height:38px;padding:0 12px;border:1px solid var(--border-default);border-radius:4px;background:#fff;font-size:13px;" />
-            <button type="button" class="btn btn-outline" id="apply-coupon-btn" style="padding:0 14px;height:38px;">Áp dụng</button>
+            <input type="text" id="coupon-input" class="dark-input" value="${appliedCode}" placeholder="Nhập mã: ROCKYBACK10" style="flex:1;height:40px;" />
+            <button type="button" class="btn btn-outline" id="apply-coupon-btn" style="padding:0 14px;height:40px;">Áp dụng</button>
           </div>
 
-          <textarea rows="2" placeholder="Ghi chú đơn hàng (giờ giao, gói quà...)" style="width:100%;padding:10px 12px;border:1px solid var(--border-default);border-radius:4px;background:#fff;font-size:13px;margin-bottom:14px;resize:vertical;"></textarea>
+          <textarea rows="2" class="dark-input" placeholder="Ghi chú đơn hàng (SĐT khách cũ, giờ giao...)" style="width:100%;height:auto;padding:10px 12px;margin-bottom:14px;resize:vertical;"></textarea>
 
           <div class="summary-row"><span>Tạm tính</span><strong>${ROCKY_APP.formatMoney(subtotal)}</strong></div>
-          <div class="summary-row"><span>Phí vận chuyển</span><span>${missing === 0 ? 'Miễn phí' : '30,000₫'}</span></div>
-          ${discountAmt > 0 ? `<div class="summary-row" style="color:var(--success);"><span>Mã giảm giá (-10%)</span><strong>-${ROCKY_APP.formatMoney(discountAmt)}</strong></div>` : ''}
+          <div class="summary-row"><span>Phí vận chuyển</span><span>${shipFee === 0 ? '<strong style="color:var(--success)">Miễn phí</strong>' : ROCKY_APP.formatMoney(shipFee)}</span></div>
+          ${discountAmt > 0 ? `<div class="summary-row" style="color:var(--success);"><span>Ưu đãi ${appliedCode} (-10%)</span><strong>-${ROCKY_APP.formatMoney(discountAmt)}</strong></div>` : ''}
           <div class="summary-row summary-total">
             <span>Tổng cộng</span>
-            <span style="color:var(--brand-primary);">${ROCKY_APP.formatMoney(total + (missing === 0 ? 0 : 30000))}</span>
+            <span style="color:#fff;">${ROCKY_APP.formatMoney(afterDiscount + shipFee)}</span>
           </div>
-          <div style="font-size:12px;color:var(--text-secondary);margin-bottom:18px;">
-            ✦ Dự kiến tích lũy: <strong>+${points.toLocaleString('vi-VN')} điểm thành viên</strong>
+          <div style="font-size:12px;color:var(--accent-gold);margin-bottom:18px;">
+            ✦ Dự kiến tích lũy: <strong>+${points.toLocaleString('vi-VN')} điểm ROCKY Insider</strong>
           </div>
 
           <button type="button" class="btn btn-dark" id="demo-checkout-btn" style="width:100%;height:46px;">Tiến Hành Thanh Toán →</button>
         </aside>
       `;
 
-      document.getElementById('apply-coupon-btn')?.addEventListener('click', () => {
-        const code = (document.getElementById('coupon-input')?.value || '').trim().toUpperCase();
-        if (code === 'ROCKY10') {
+      function applyVoucher(codeRaw) {
+        const code = (codeRaw || '').trim().toUpperCase();
+        if (code === 'ROCKYBACK10' || code === 'ROCKY10') {
+          if (subtotal < 500000) {
+            ROCKY_APP.showSimpleToast('Mã ROCKYBACK10 áp dụng cho đơn từ 500,000₫');
+            return;
+          }
+          appliedCode = code;
           appliedDiscountPct = 0.1;
-          ROCKY_APP.showSimpleToast('Áp dụng thành công mã ROCKY10 (-10%)!');
+          ROCKY_APP.showSimpleToast(`Áp dụng thành công mã ${code} (-10% + Freeship)!`);
           window.renderCartPage();
         } else {
-          ROCKY_APP.showSimpleToast('Thử nhập mã demo: ROCKY10 để giảm 10%');
+          ROCKY_APP.showSimpleToast('Hãy thử nhập mã khách cũ: ROCKYBACK10');
         }
+      }
+
+      document.getElementById('apply-coupon-btn')?.addEventListener('click', () => {
+        applyVoucher(document.getElementById('coupon-input')?.value);
       });
+      document.getElementById('quick-apply-loyalty')?.addEventListener('click', () => applyVoucher('ROCKYBACK10'));
 
       document.getElementById('demo-checkout-btn')?.addEventListener('click', () => {
         ROCKY_APP.saveCart([]);
+        appliedCode = '';
         appliedDiscountPct = 0;
-        ROCKY_APP.showSimpleToast('Đặt hàng demo thành công! Cảm ơn bạn đã trải nghiệm ROCKY.');
+        ROCKY_APP.showSimpleToast('Đặt hàng demo thành công! Cảm ơn bạn đã trải nghiệm ROCKY DENIM.');
         window.renderCartPage();
       });
     };
 
     document.addEventListener('DOMContentLoaded', () => {
       window.renderCartPage();
-      document.getElementById('cart-upsell-grid').innerHTML = ROCKY_DATA.products.slice(0, 4)
+      document.getElementById('cart-upsell-grid').innerHTML = ROCKY_DATA.products
+        .filter(p => p.isBestSeller)
+        .slice(0, 4)
         .map(p => ROCKY_APP.renderProductCard(p))
         .join('');
     });

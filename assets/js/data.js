@@ -1,511 +1,683 @@
 /* ==========================================================================
-   ROCKY WEBSITE TEMPLATE — DỮ LIỆU MẪU SẢN PHẨM, BST, CỬA HÀNG & FEEDBACK
+   ROCKY DENIM — DỮ LIỆU CHÂN THẬT (NEW ARRIVAL PREVIEW, BEST SELLERS, BST & KOL)
+   Nguồn dữ liệu & hình ảnh: C:\Users\ADMIN\Desktop\ROCKY
    ========================================================================== */
 
 window.ROCKY_DATA = {
-  freeshipThreshold: 500000,
+  freeshipThreshold: 800000,
   announcements: [
-    'MIỄN PHÍ VẬN CHUYỂN CHO ĐƠN HÀNG TỪ 500,000₫',
-    'TÍCH ĐIỂM 5% THÀNH VIÊN CHO MỌI ĐƠN HÀNG TẠI ROCKY',
-    'HỖ TRỢ ĐỔI / TRẢ LINH HOẠT TRONG VÒNG 15 NGÀY'
+    'THE RETURN CLUB — GIẢM 10% CHO KHÁCH HÀNG CŨ KHI MUA TẠI WEBSITE (MÃ: ROCKYBACK10)',
+    'MIỄN PHÍ VẬN CHUYỂN TOÀN QUỐC CHO ĐƠN HÀNG TỪ 800,000₫',
+    'NEW ARRIVAL ARCHIVE \'26 ĐÃ LÊN KỆ — HỖ TRỢ ĐỔI SIZE TRONG 15 NGÀY'
   ],
 
+  /* PHẦN 1: ẢNH BÌA (3 SLIDES TONE TỐI, NGẦU, SANG) */
   heroSlides: [
     {
-      eyebrow: 'ROCKY — NEW SEASON 2026',
-      title: 'Minimalist Elegance For Every Day',
-      desc: 'Thiết kế tinh giản, phom dáng tôn nét thanh lịch cùng chất liệu linen và lụa cao cấp dành riêng cho nhịp sống hiện đại.',
-      ctaText: 'Khám phá ngay',
+      eyebrow: 'ROCKY DENIM · ARCHIVE \'26',
+      title: 'RAW SILHOUETTES. DARK ATTITUDE.',
+      desc: 'Tuyên ngôn denim thế hệ mới: phom dáng sắc lạnh, xử lý wash thủ công và đường cắt tôn dáng đầy bản lĩnh.',
+      ctaText: 'Khám Phá New Arrival',
       ctaHref: 'collections.html?cat=new-arrival',
+      secondaryText: 'Xem Best Sellers',
+      secondaryHref: 'collections.html?cat=best-seller',
       image: 'assets/images/hero-1.jpg'
     },
     {
-      eyebrow: 'NEW COLLECTION — SOFT RADIANCE',
-      title: 'Chạm Nhẹ Nắng Mới Cùng Rocky',
-      desc: 'Bộ sưu tập mới với bảng màu pastel dịu mắt, dễ ứng dụng từ công sở đến dạo phố cuối tuần.',
+      eyebrow: 'LIMITED DROP · 5 SIGNATURE LOOKS',
+      title: 'NOIR REBELLION COLLECTION',
+      desc: 'Từ Set Napoleon quân đội tương phản Đen – Trắng, Cargo Camo đa túi đến Distressed Denim bụi bặm chuẩn sàn diễn.',
       ctaText: 'Xem Bộ Sưu Tập',
       ctaHref: 'lookbook.html',
+      secondaryText: 'Ưu Đãi Khách Cũ -10%',
+      secondaryHref: '#loyalty-promo',
       image: 'assets/images/hero-2.jpg'
+    },
+    {
+      eyebrow: 'EDITORIAL CAMPAIGN · COUPLE SERIES',
+      title: 'MIDNIGHT STITCH & RAW DENIM',
+      desc: 'Chất liệu Raw Denim đen tuyền kết hợp đường chỉ nổi thủ công và Red Tag biểu tượng của ROCKY DENIM.',
+      ctaText: 'Mua Ngay BST Mới',
+      ctaHref: 'collections.html?cat=new-arrival',
+      secondaryText: 'Khám Phá Lookbook',
+      secondaryHref: 'lookbook.html',
+      image: 'assets/images/hero-3.jpg'
     }
   ],
 
+  /* PHẦN 4: CÁC BỘ SƯU TẬP ROCKY ĐANG CÓ (ẢNH TỪ CÁC FOLDER KHÁC TRONG ROCKY) */
   collections: [
     {
-      id: 'soft-radiance',
-      name: 'Soft Radiance',
-      season: 'Xuân Hè 2026',
-      desc: 'Những thiết kế mềm mại mang gam màu kem, xanh pastel và chất liệu thoáng nhẹ dưới nắng.',
-      image: 'assets/images/prod-2.jpg',
+      id: 'kithys-rocky',
+      name: 'KITHYS × ROCKY',
+      season: 'Limited Collab Capsule',
+      desc: 'Sự kết hợp giữa tinh thần Y2K sắc sảo và kỹ nghệ cắt may denim tôn dáng đặc trưng của ROCKY DENIM.',
+      image: 'assets/images/col-kithys.jpg',
       heroImage: 'assets/images/hero-2.jpg'
     },
     {
-      id: 'modern-tailoring',
-      name: 'Modern Tailoring',
-      season: 'Công sở thanh lịch',
-      desc: 'Blazer dáng lửng, quần suông và set vest tối giản mang đến phong thái tự tin cả ngày dài.',
-      image: 'assets/images/prod-1.jpg',
+      id: 'noir-stitch-lab',
+      name: 'NOIR STITCH LAB',
+      season: 'Tailored Dark Denim',
+      desc: 'Tập trung vào các thiết kế denim tối màu, chỉ nổi thủ công và đường cắt cạp trễ kéo dài đôi chân.',
+      image: 'assets/images/col-stitchlab.jpg',
+      heroImage: 'assets/images/hero-3.jpg'
+    },
+    {
+      id: 'dirty-earth-shadow',
+      name: 'DIRTY EARTH & SHADOW',
+      season: 'Acid Wash & Y2K Vintage',
+      desc: 'Bảng màu wash rêu khói, xám bụi và indigo bạc màu tự nhiên mang đậm dấu ấn đường phố thập niên 2000.',
+      image: 'assets/images/col-dirtyearth.jpg',
       heroImage: 'assets/images/hero-1.jpg'
     },
     {
-      id: 'daily-chic',
-      name: 'Rocky Daily',
-      season: 'Ứng dụng hàng ngày',
-      desc: 'Cardigan dệt kim, áo kiểu và đầm suông linh hoạt phối nhanh mỗi sáng.',
-      image: 'assets/images/prod-5.jpg',
-      heroImage: 'assets/images/daily-2.jpg'
-    },
-    {
-      id: 'evening-muse',
-      name: 'Evening Muse',
-      season: 'Tiệc nhẹ & Sự kiện',
-      desc: 'Phom dáng tôn eo, chất lụa rũ và gam màu tối giản sang trọng cho buổi tối đáng nhớ.',
-      image: 'assets/images/prod-4.jpg',
-      heroImage: 'assets/images/daily-3.jpg'
+      id: 'black-brown-tag',
+      name: 'SIGNATURE TAG SERIES',
+      season: 'Black Tag & Brown Tag',
+      desc: 'Dòng quần ống suông Boyfriend kinh điển gắn mác da đặc trưng — dễ phối mọi outfit từ tối giản đến cá tính.',
+      image: 'assets/images/col-blacktag.jpg',
+      heroImage: 'assets/images/promo-loyalty.jpg'
     }
   ],
 
+  /* DANH SÁCH SẢN PHẨM: 8 NEW ARRIVAL (PREVIEW) + 8 BEST SELLERS THỰC TẾ */
   products: [
+    /* ================= PHẦN 2: NEW ARRIVAL (100% TỪ FOLDER PREVIEW) ================= */
     {
-      id: 'rk-001',
-      sku: 'RK260101',
-      name: 'Set Blazer Linen Lửng & Quần Suông Clara',
-      category: 'set-do',
-      categoryName: 'Set đồ',
-      collection: 'modern-tailoring',
-      price: 1190000,
-      oldPrice: 1390000,
-      badges: ['-15%', 'NEW'],
+      id: 'rk-na-01',
+      sku: 'PL2782D51-BK',
+      name: 'Set Napoleon Noir Jacket & Nova Skort Đen',
+      category: 'set-ao',
+      categoryName: 'Set & Áo Jacket',
+      collection: 'kithys-rocky',
+      price: 1150000,
+      oldPrice: 1290000,
+      badges: ['NEW', '-11%'],
       isNew: true,
-      isBestSeller: true,
-      sold: 428,
-      rating: 4.9,
-      reviewCount: 46,
-      sizes: [
-        { label: 'S', inStock: true },
-        { label: 'M', inStock: true },
-        { label: 'L', inStock: true },
-        { label: 'XL', inStock: false }
-      ],
-      colors: [
-        { name: 'Kem sữa', hex: '#EDE3D5', img: 'assets/images/prod-1.jpg' },
-        { name: 'Be cát', hex: '#D8C3AE', img: 'assets/images/prod-6.jpg' }
-      ],
-      images: [
-        'assets/images/prod-1.jpg',
-        'assets/images/daily-2.jpg',
-        'assets/images/prod-6.jpg',
-        'assets/images/hero-1.jpg'
-      ],
-      description: 'Thiết kế set áo blazer dáng lửng kết hợp quần ống rộng cạp cao giúp kéo dài tỷ lệ đôi chân. Chất liệu linen pha cotton cao cấp đứng phom nhưng vẫn mềm mát suốt cả ngày.',
-      material: '70% Linen tự nhiên, 30% Cotton mềm chống nhăn nhẹ.',
-      care: 'Giặt tay nước lạnh hoặc giặt máy chế độ nhẹ trong túi giặt. Ủi hơi nước nhiệt độ trung bình.'
-    },
-    {
-      id: 'rk-002',
-      sku: 'RK260102',
-      name: 'Đầm Midi Chữ A Tay Phồng Sky Breeze',
-      category: 'dam',
-      categoryName: 'Đầm',
-      collection: 'soft-radiance',
-      price: 690000,
-      oldPrice: 890000,
-      badges: ['-22%', 'NEW'],
-      isNew: true,
-      isBestSeller: true,
-      sold: 614,
-      rating: 4.9,
-      reviewCount: 72,
+      isBestSeller: false,
+      sold: 142,
+      rating: 5.0,
+      reviewCount: 24,
       sizes: [
         { label: 'S', inStock: true },
         { label: 'M', inStock: true },
         { label: 'L', inStock: true }
       ],
       colors: [
-        { name: 'Xanh phấn', hex: '#C6DCEB', img: 'assets/images/prod-2.jpg' },
-        { name: 'Hồng gỗ', hex: '#CFA4A8', img: 'assets/images/daily-3.jpg' },
-        { name: 'Kem nhạt', hex: '#F3ECE2', img: 'assets/images/daily-1.jpg' }
+        { name: 'Noir Đen', hex: '#141418', img: 'assets/images/na-1a.jpg' },
+        { name: 'Ivory Trắng', hex: '#F2F0EB', img: 'assets/images/na-2a.jpg' }
       ],
-      images: [
-        'assets/images/prod-2.jpg',
-        'assets/images/daily-1.jpg',
-        'assets/images/daily-3.jpg',
-        'assets/images/hero-2.jpg'
-      ],
-      description: 'Đầm midi dáng chữ A thanh thoát với chi tiết chiết eo thắt nơ tôn dáng và tay ngắn phồng nhẹ che khuyết điểm bắp tay tinh tế.',
-      material: 'Cotton Poplin Nhật mịn nhẹ, có lớp lót habutai thoáng khí.',
-      care: 'Không dùng chất tẩy mạnh, phơi trong bóng râm để giữ màu xanh pastel bền đẹp.'
+      images: ['assets/images/na-1a.jpg', 'assets/images/na-1b.jpg', 'assets/images/na-1c.jpg'],
+      description: 'Combo Set Napoleon Jacket phom lửng đính khuy kim loại quân đội phối cùng Váy quần Nova Skort đồng bộ. Form đứng sắc nét, tôn eo cực chuẩn cho mọi buổi tiệc tối.',
+      material: 'Denim Kaki dày 12oz đứng phom, phụ kiện khuy hợp kim ánh bạc chống gỉ.',
+      care: 'Lộn trái sản phẩm trước khi giặt tay nước lạnh, tránh chất tẩy mạnh để giữ màu đen sâu.'
     },
     {
-      id: 'rk-003',
-      sku: 'RK260103',
-      name: 'Set Áo Lụa Ngà & Chân Váy Xếp Ly Mocha',
-      category: 'chan-vay',
-      categoryName: 'Chân váy',
-      collection: 'modern-tailoring',
-      price: 850000,
+      id: 'rk-na-02',
+      sku: 'PL2782D51-WH',
+      name: 'Set Napoleon Ivory Jacket & Nova Skort Trắng',
+      category: 'set-ao',
+      categoryName: 'Set & Áo Jacket',
+      collection: 'kithys-rocky',
+      price: 1150000,
       oldPrice: null,
       badges: ['NEW'],
       isNew: true,
       isBestSeller: false,
-      sold: 235,
-      rating: 4.8,
-      reviewCount: 29,
+      sold: 118,
+      rating: 4.9,
+      reviewCount: 19,
       sizes: [
         { label: 'S', inStock: true },
         { label: 'M', inStock: true },
         { label: 'L', inStock: true }
       ],
       colors: [
-        { name: 'Trắng ngà / Nâu', hex: '#8B6F5C', img: 'assets/images/prod-3.jpg' },
-        { name: 'Kem', hex: '#ECE5D8', img: 'assets/images/prod-1.jpg' }
+        { name: 'Ivory Trắng', hex: '#F2F0EB', img: 'assets/images/na-2a.jpg' },
+        { name: 'Noir Đen', hex: '#141418', img: 'assets/images/na-1a.jpg' }
       ],
-      images: [
-        'assets/images/prod-3.jpg',
-        'assets/images/daily-2.jpg',
-        'assets/images/prod-1.jpg'
-      ],
-      description: 'Sự kết hợp chuẩn mực giữa áo sơ mi lụa mềm rũ và chân váy midi xếp ly bản nhỏ chuyển động uyển chuyển trong từng bước đi.',
-      material: 'Lụa Tencel cao cấp kết hợp Tuytsi mỏng mềm.',
-      care: 'Giặt tay nhẹ nhàng, treo thẳng bằng móc có kẹp để giữ nếp ly.'
+      images: ['assets/images/na-2a.jpg', 'assets/images/na-2b.jpg', 'assets/images/na-2c.jpg'],
+      description: 'Phiên bản màu trắng ngà quyền lực của dòng Napoleon trứ danh. Hàng khuy kim loại nổi bật tạo điểm nhấn high-fashion ngay cả khi phối riêng áo hoặc váy.',
+      material: '100% Cotton Twill Denim dày dặn không lộ, có lớp quần bảo hộ bên trong skort.',
+      care: 'Giặt riêng với đồ tối màu, ủi hơi nước nhiệt độ trung bình.'
     },
     {
-      id: 'rk-004',
-      sku: 'RK260104',
-      name: 'Đầm Midi Cổ Vuông Tối Giản Noir Muse',
-      category: 'dam',
-      categoryName: 'Đầm',
-      collection: 'evening-muse',
-      price: 760000,
-      oldPrice: 950000,
-      badges: ['-20%', 'HOT'],
+      id: 'rk-na-03',
+      sku: 'RK26-CM03',
+      name: 'Quần Cargo Baggy Camo Xám Multi-Pocket',
+      category: 'cargo-baggy',
+      categoryName: 'Cargo & Baggy',
+      collection: 'dirty-earth-shadow',
+      price: 780000,
+      oldPrice: 890000,
+      badges: ['NEW', '-12%'],
+      isNew: true,
+      isBestSeller: false,
+      sold: 96,
+      rating: 4.9,
+      reviewCount: 15,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
+      ],
+      colors: [
+        { name: 'Camo Xám Khói', hex: '#6F736E', img: 'assets/images/na-3a.jpg' }
+      ],
+      images: ['assets/images/na-3a.jpg', 'assets/images/na-3b.jpg', 'assets/images/na-3c.jpg'],
+      description: 'Quần túi hộp Cargo dáng thụng rộng với họa tiết rằn ri xám khói độc quyền. Thiết kế 6 túi nổi kèm dây rút ống tạo hiệu ứng xếp ly streetwear cực ngầu.',
+      material: 'Cotton Ripstop Denim mềm rũ nhưng vẫn giữ phom rộng đẹp.',
+      care: 'Giặt máy chế độ nhẹ, phơi râm giữ sắc độ wash camo.'
+    },
+    {
+      id: 'rk-na-04',
+      sku: 'RK26-DS05',
+      name: 'Quần Boy Rách Distressed Indigo Vintage',
+      category: 'ong-suong',
+      categoryName: 'Ống Suông & Boy',
+      collection: 'dirty-earth-shadow',
+      price: 720000,
+      oldPrice: null,
+      badges: ['NEW'],
+      isNew: true,
+      isBestSeller: false,
+      sold: 108,
+      rating: 4.9,
+      reviewCount: 17,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: false }
+      ],
+      colors: [
+        { name: 'Indigo Wash Rách', hex: '#394D63', img: 'assets/images/na-4a.jpg' }
+      ],
+      images: ['assets/images/na-4a.jpg', 'assets/images/na-4b.jpg', 'assets/images/na-4c.jpg'],
+      description: 'Xử lý wash bụi kết hợp vết xước rách thủ công chuẩn chất rock-chic. Phối hoàn hảo với áo khoác da đen hoặc áo ôm sát người.',
+      material: '100% Cotton Denim 13oz không giãn, càng mặc càng lên phom tự nhiên.',
+      care: 'Giặt tay hạn chế kéo mạnh vùng rách, không sấy nhiệt cao.'
+    },
+    {
+      id: 'rk-na-05',
+      sku: 'RK26-ST12',
+      name: 'Quần Baggy Raw Đen Chỉ Nổi Stitch Noir',
+      category: 'cargo-baggy',
+      categoryName: 'Cargo & Baggy',
+      collection: 'noir-stitch-lab',
+      price: 690000,
+      oldPrice: 790000,
+      badges: ['NEW', '-13%'],
+      isNew: true,
+      isBestSeller: false,
+      sold: 164,
+      rating: 5.0,
+      reviewCount: 28,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
+      ],
+      colors: [
+        { name: 'Raw Đen Chỉ Vàng', hex: '#18181D', img: 'assets/images/na-5a.jpg' }
+      ],
+      images: ['assets/images/na-5a.jpg', 'assets/images/na-5b.jpg', 'assets/images/na-5c.jpg'],
+      description: 'Dáng quần baggy phồng nghệ thuật trên nền Raw Denim đen tuyền, chạy đường chỉ nổi họa tiết uốn lượn dọc ống quần kèm Red Tag ROCKY nổi bật sau lưng.',
+      material: 'Raw Denim đen 13.5oz đứng phom mạnh mẽ.',
+      care: 'Lộn trái giặt lạnh lần đầu để khóa màu đen sâu nguyên bản.'
+    },
+    {
+      id: 'rk-na-06',
+      sku: 'RK26-JT13',
+      name: 'Quần Jorts Ngố Denim Chỉ Nổi Red Tag',
+      category: 'jorts-short',
+      categoryName: 'Jorts & Short',
+      collection: 'noir-stitch-lab',
+      price: 590000,
+      oldPrice: null,
+      badges: ['NEW'],
+      isNew: true,
+      isBestSeller: false,
+      sold: 132,
+      rating: 4.9,
+      reviewCount: 21,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
+      ],
+      colors: [
+        { name: 'Midnight Raw', hex: '#1A1C24', img: 'assets/images/na-6a.jpg' }
+      ],
+      images: ['assets/images/na-6a.jpg', 'assets/images/na-6b.jpg', 'assets/images/na-6c.jpg'],
+      description: 'Quần Jorts lửng qua gối dáng A rộng cá tính, điểm nhấn đường chỉ nổi đối xứng và mác da đỏ ROCKY sau cạp quần cực kỳ nhận diện.',
+      material: 'Raw Indigo Black Denim 12.5oz giữ nếp cứng cáp.',
+      care: 'Giặt tay nước mát, phơi ngược phần cạp.'
+    },
+    {
+      id: 'rk-na-07',
+      sku: 'PL2583J04',
+      name: 'Quần Loe Bootcut Lowline Dark Indigo',
+      category: 'quan-loe',
+      categoryName: 'Quần Loe / Flare',
+      collection: 'noir-stitch-lab',
+      price: 500000,
+      oldPrice: 590000,
+      badges: ['NEW', '-15%'],
+      isNew: true,
+      isBestSeller: false,
+      sold: 215,
+      rating: 4.9,
+      reviewCount: 39,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
+      ],
+      colors: [
+        { name: 'Dark Indigo', hex: '#1F304D', img: 'assets/images/na-7a.jpg' }
+      ],
+      images: ['assets/images/na-7a.jpg', 'assets/images/na-7b.jpg', 'assets/images/na-7c.jpg'],
+      description: 'Quần bootcut cạp trễ màu xanh chàm đậm tôn đường cong hông và kéo dài tỷ lệ chân vượt trội, gắn mác da đen ROCKY khắc chìm sang trọng.',
+      material: '98% Cotton Denim, 2% Spandex co giãn nhẹ ôm đùi cực êm.',
+      care: 'Giặt lộn trái nước lạnh, không ngâm quá 15 phút.'
+    },
+    {
+      id: 'rk-na-08',
+      sku: 'PL115J27',
+      name: 'Quần Loe Cạp Trễ Dirty Wash Olive Y2K',
+      category: 'quan-loe',
+      categoryName: 'Quần Loe / Flare',
+      collection: 'dirty-earth-shadow',
+      price: 580000,
+      oldPrice: null,
+      badges: ['NEW'],
+      isNew: true,
+      isBestSeller: false,
+      sold: 179,
+      rating: 4.9,
+      reviewCount: 31,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
+      ],
+      colors: [
+        { name: 'Dirty Olive', hex: '#545B49', img: 'assets/images/na-8a.jpg' }
+      ],
+      images: ['assets/images/na-8a.jpg', 'assets/images/na-8b.jpg', 'assets/images/na-8c.jpg'],
+      description: 'Tông màu wash bẩn rêu xám cực hiếm và cuốn hút. Phom ống loe vừa phải tạo hiệu ứng chân thẳng tắp chuẩn Y2K high-fashion.',
+      material: 'Denim Wash Enzyme cao cấp mềm mại ngay từ lần mặc đầu tiên.',
+      care: 'Giặt riêng đồ sáng màu, phơi trong bóng râm.'
+    },
+
+    /* ================= PHẦN 5: BEST SELLERS THỰC TẾ ROCKY DENIM ================= */
+    {
+      id: 'rk-bs-01',
+      sku: 'PLP030SN102',
+      name: 'Quần Loe Wild Flare Cạp Trễ Vát V',
+      category: 'quan-loe',
+      categoryName: 'Quần Loe / Flare',
+      collection: 'dirty-earth-shadow',
+      price: 600000,
+      oldPrice: 690000,
+      badges: ['TOP #1', '-13%'],
       isNew: false,
       isBestSeller: true,
-      sold: 812,
+      sold: 842,
       rating: 5.0,
+      reviewCount: 128,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
+      ],
+      colors: [
+        { name: 'Xám Wash Rêu', hex: '#50574F', img: 'assets/images/bs-1a.jpg' },
+        { name: 'Xanh Khói', hex: '#4B6172', img: 'assets/images/bs-1b.jpg' }
+      ],
+      images: ['assets/images/bs-1a.jpg', 'assets/images/bs-1b.jpg', 'assets/images/bs-1c.jpg'],
+      description: 'HERO SKU #1 DOANH SỐ TẠI ROCKY DENIM. Chi tiết cạp vát chữ V phía trước giúp hack vòng eo thon gọn tức thì, kết hợp ống loe mềm rũ phủ giày cực tôn dáng.',
+      material: 'Denim Cotton pha Spandex 2% ôm gọn phần hông – đùi, thoải mái vận động.',
+      care: 'Lộn trái giặt nước mát, không sấy khô nhiệt độ cao.'
+    },
+    {
+      id: 'rk-bs-02',
+      sku: 'PL2731J37-BL',
+      name: 'Quần Ống Suông Wash Xanh Black Tag',
+      category: 'ong-suong',
+      categoryName: 'Ống Suông & Boy',
+      collection: 'black-brown-tag',
+      price: 520000,
+      oldPrice: null,
+      badges: ['TOP #2', 'HOT'],
+      isNew: false,
+      isBestSeller: true,
+      sold: 716,
+      rating: 4.9,
       reviewCount: 94,
       sizes: [
-        { label: 'S', inStock: true },
-        { label: 'M', inStock: true },
-        { label: 'L', inStock: true },
-        { label: 'XL', inStock: true }
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
       ],
       colors: [
-        { name: 'Đen tuyền', hex: '#1C1C1E', img: 'assets/images/prod-4.jpg' },
-        { name: 'Hồng tro', hex: '#C7969B', img: 'assets/images/daily-3.jpg' }
+        { name: 'Wash Xanh Bạc', hex: '#718DA8', img: 'assets/images/bs-2a.jpg' },
+        { name: 'Trắng Kem', hex: '#ECEAE4', img: 'assets/images/bs-3a.jpg' }
       ],
-      images: [
-        'assets/images/prod-4.jpg',
-        'assets/images/daily-3.jpg',
-        'assets/images/hero-2.jpg'
-      ],
-      description: 'Chiếc đầm đen kinh điển với đường cắt cổ vuông thanh lịch và dây vai mảnh, tôn trọn xương quai xanh mà vẫn giữ vẻ tinh tế sang trọng.',
-      material: 'Vải chéo Ý co giãn nhẹ 2 chiều, giữ phom hoàn hảo.',
-      care: 'Giặt khô hoặc giặt tay nước mát, lộn trái khi ủi.'
+      images: ['assets/images/bs-2a.jpg', 'assets/images/bs-2b.jpg', 'assets/images/bs-2c.jpg'],
+      description: 'Mẫu quần ống suông Boyfriend có tỷ lệ săn đón cao nhất dòng Signature Tag. Nước wash xanh sáng tự nhiên, che khuyết điểm chân và cực kỳ dễ phối áo crop/blazer.',
+      material: '100% Cotton Denim 12oz mềm thoáng, đứng ống thẳng tắp.',
+      care: 'Giặt máy chế độ nhẹ, ủi nhiệt trung bình.'
     },
     {
-      id: 'rk-005',
-      sku: 'RK260105',
-      name: 'Áo Cardigan Dệt Kim Kẻ Ngang Parisian',
-      category: 'ao',
-      categoryName: 'Áo',
-      collection: 'daily-chic',
-      price: 540000,
-      oldPrice: null,
-      badges: ['NEW'],
-      isNew: true,
-      isBestSeller: true,
-      sold: 509,
-      rating: 4.8,
-      reviewCount: 51,
-      sizes: [
-        { label: 'FS', inStock: true },
-        { label: 'S', inStock: true },
-        { label: 'M', inStock: true }
-      ],
-      colors: [
-        { name: 'Kem kẻ Navy', hex: '#283655', img: 'assets/images/prod-5.jpg' },
-        { name: 'Kem trơn', hex: '#EFE7DA', img: 'assets/images/daily-1.jpg' }
-      ],
-      images: [
-        'assets/images/prod-5.jpg',
-        'assets/images/daily-2.jpg',
-        'assets/images/prod-1.jpg'
-      ],
-      description: 'Cardigan len sợi cotton mảnh thoáng mát, khoác nhẹ ngoài áo thun hoặc cài cúc mặc như áo kiểu đều chuẩn phong cách Pháp thanh lịch.',
-      material: '100% Cotton Knit sợi mịn không xù lông.',
-      care: 'Giặt tay và phơi ngang trên bề mặt phẳng để không bị giãn áo.'
-    },
-    {
-      id: 'rk-006',
-      sku: 'RK260106',
-      name: 'Set Gile Không Tay & Quần Short Xếp Ly Blush',
-      category: 'set-do',
-      categoryName: 'Set đồ',
-      collection: 'daily-chic',
-      price: 680000,
-      oldPrice: 850000,
-      badges: ['-20%', 'NEW'],
-      isNew: true,
-      isBestSeller: true,
-      sold: 388,
-      rating: 4.9,
-      reviewCount: 41,
-      sizes: [
-        { label: 'S', inStock: true },
-        { label: 'M', inStock: true },
-        { label: 'L', inStock: false }
-      ],
-      colors: [
-        { name: 'Hồng be', hex: '#DFC7BF', img: 'assets/images/prod-6.jpg' },
-        { name: 'Kem sáng', hex: '#EFE8DC', img: 'assets/images/prod-1.jpg' }
-      ],
-      images: [
-        'assets/images/prod-6.jpg',
-        'assets/images/prod-1.jpg',
-        'assets/images/daily-1.jpg'
-      ],
-      description: 'Set đồ trẻ trung gồm áo vest gile cài nút trước cùng quần short cạp cao xếp ly tinh gọn, phù hợp dạo phố, đi cà phê hoặc du lịch.',
-      material: 'Vải bố Hàn mềm mịn, đứng dáng, thấm hút tốt.',
-      care: 'Giặt máy chế độ nhẹ ở 30°C, ủi nhiệt độ thấp.'
-    },
-    {
-      id: 'rk-007',
-      sku: 'RK260107',
-      name: 'Đầm Linen Dạo Phố Nắng Sớm Saigon Morning',
-      category: 'dam',
-      categoryName: 'Đầm',
-      collection: 'soft-radiance',
-      price: 620000,
-      oldPrice: null,
-      badges: ['NEW'],
-      isNew: true,
-      isBestSeller: false,
-      sold: 274,
-      rating: 4.9,
-      reviewCount: 33,
-      sizes: [
-        { label: 'S', inStock: true },
-        { label: 'M', inStock: true },
-        { label: 'L', inStock: true }
-      ],
-      colors: [
-        { name: 'Trắng kem', hex: '#F4EDE1', img: 'assets/images/daily-1.jpg' },
-        { name: 'Xanh pastel', hex: '#C6DCEB', img: 'assets/images/prod-2.jpg' }
-      ],
-      images: [
-        'assets/images/daily-1.jpg',
-        'assets/images/prod-2.jpg',
-        'assets/images/hero-2.jpg'
-      ],
-      description: 'Đầm linen thoáng nhẹ cho những buổi cà phê sáng cuối tuần, thiết kế tối giản dễ phối cùng túi cói hoặc giày sandal bệt.',
-      material: '100% Linen bột đã xử lý mềm.',
-      care: 'Giặt tay nước lạnh, phơi tự nhiên bằng móc gỗ.'
-    },
-    {
-      id: 'rk-008',
-      sku: 'RK260108',
-      name: 'Áo Lụa Tay Ngắn & Quần Tây Ống Suông Ivory',
-      category: 'quan',
-      categoryName: 'Quần',
-      collection: 'modern-tailoring',
-      price: 590000,
-      oldPrice: 720000,
-      badges: ['-18%', 'HOT'],
+      id: 'rk-bs-03',
+      sku: 'PL2731J37-BR',
+      name: 'Quần Ống Suông Trắng Brown Tag',
+      category: 'ong-suong',
+      categoryName: 'Ống Suông & Boy',
+      collection: 'black-brown-tag',
+      price: 520000,
+      oldPrice: 590000,
+      badges: ['TOP #3', '-12%'],
       isNew: false,
       isBestSeller: true,
-      sold: 645,
-      rating: 4.9,
-      reviewCount: 68,
-      sizes: [
-        { label: 'S', inStock: true },
-        { label: 'M', inStock: true },
-        { label: 'L', inStock: true }
-      ],
-      colors: [
-        { name: 'Be ấm', hex: '#D6C6B2', img: 'assets/images/daily-2.jpg' },
-        { name: 'Kem', hex: '#EDE3D5', img: 'assets/images/prod-1.jpg' }
-      ],
-      images: [
-        'assets/images/daily-2.jpg',
-        'assets/images/prod-3.jpg',
-        'assets/images/prod-1.jpg'
-      ],
-      description: 'Quần tây ống suông xếp ly phía trước phối cùng áo lụa mềm màu ngà, item không thể thiếu trong tủ đồ công sở hiện đại.',
-      material: 'Tuytsi cao cấp rũ mềm, không nhăn khi ngồi lâu.',
-      care: 'Giặt máy trong túi giặt, ủi hơi nước giữ ly quần sắc nét.'
-    },
-    {
-      id: 'rk-009',
-      sku: 'RK260109',
-      name: 'Đầm Lụa Satin Dự Tiệc Rose Mist',
-      category: 'dam',
-      categoryName: 'Đầm',
-      collection: 'evening-muse',
-      price: 890000,
-      oldPrice: 1090000,
-      badges: ['-18%', 'NEW'],
-      isNew: true,
-      isBestSeller: true,
-      sold: 319,
+      sold: 638,
       rating: 5.0,
-      reviewCount: 37,
+      reviewCount: 86,
       sizes: [
-        { label: 'S', inStock: true },
-        { label: 'M', inStock: true },
-        { label: 'L', inStock: true }
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
       ],
       colors: [
-        { name: 'Hồng phấn trầm', hex: '#C9989E', img: 'assets/images/daily-3.jpg' },
-        { name: 'Đen', hex: '#1C1C1E', img: 'assets/images/prod-4.jpg' }
+        { name: 'Trắng Ivory', hex: '#F1EEE7', img: 'assets/images/bs-3a.jpg' },
+        { name: 'Wash Xanh', hex: '#718DA8', img: 'assets/images/bs-2a.jpg' }
       ],
-      images: [
-        'assets/images/daily-3.jpg',
-        'assets/images/prod-4.jpg',
-        'assets/images/hero-2.jpg'
-      ],
-      description: 'Thiết kế đầm slip lụa satin ánh mờ tự nhiên cắt chéo ôm nhẹ theo đường cong cơ thể, lý tưởng cho tiệc tối và sự kiện.',
-      material: 'Lụa Satin Hàn Quốc dày dặn không lộ đường may.',
-      care: 'Giặt tay bằng nước giặt dịu nhẹ, không vắt xoắn mạnh.'
+      images: ['assets/images/bs-3a.jpg', 'assets/images/bs-3b.jpg', 'assets/images/bs-3c.jpg'],
+      description: 'Chiếc quần denim trắng hoàn hảo với độ dày dặn không lộ nội y, điểm nhấn dây tag da nâu Brown Tag tinh tế ở đỉa quần tạo chất sang chảnh khác biệt.',
+      material: '100% Cotton Denim trắng dày 12.5oz mềm mịn.',
+      care: 'Giặt riêng với đồ trắng, tránh phơi trực tiếp dưới nắng gắt.'
     },
     {
-      id: 'rk-010',
-      sku: 'RK260110',
-      name: 'Quần Jeans Ống Đứng Cạp Cao Light Blue',
-      category: 'quan',
-      categoryName: 'Quần',
-      collection: 'daily-chic',
-      price: 560000,
+      id: 'rk-bs-04',
+      sku: 'PL2037J36',
+      name: 'Quần Patchy Xếp Ly Tầng Cạp Trễ',
+      category: 'quan-loe',
+      categoryName: 'Quần Loe / Flare',
+      collection: 'kithys-rocky',
+      price: 650000,
+      oldPrice: null,
+      badges: ['TOP #4', 'HOT'],
+      isNew: false,
+      isBestSeller: true,
+      sold: 504,
+      rating: 4.9,
+      reviewCount: 63,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: false }
+      ],
+      colors: [
+        { name: 'Ice Blue Wash', hex: '#9AB4CB', img: 'assets/images/bs-4a.jpg' }
+      ],
+      images: ['assets/images/bs-4a.jpg', 'assets/images/bs-4b.jpg', 'assets/images/bs-4c.jpg'],
+      description: 'Thiết kế Patchy cắt ghép độc đáo với hiệu ứng xếp ly tầng nhẹ phần ống dưới mang đậm tinh thần Y2K Nhật – Hàn cực kỳ hút mắt khi bước đi.',
+      material: 'Denim Wash xanh băng nhẹ mát, co giãn nhẹ.',
+      care: 'Giặt tay hoặc túi giặt, treo thẳng giữ nếp xếp ống.'
+    },
+    {
+      id: 'rk-bs-05',
+      sku: 'PL1294J13',
+      name: 'Quần Loe Cạp Thấp Trendy Đen Y2K',
+      category: 'quan-loe',
+      categoryName: 'Quần Loe / Flare',
+      collection: 'noir-stitch-lab',
+      price: 420000,
+      oldPrice: 490000,
+      badges: ['TOP #5', '-14%'],
+      isNew: false,
+      isBestSeller: true,
+      sold: 789,
+      rating: 4.9,
+      reviewCount: 112,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
+      ],
+      colors: [
+        { name: 'Đen Tuyền', hex: '#141417', img: 'assets/images/bs-5a.jpg' },
+        { name: 'Xanh Bạc', hex: '#7A96B0', img: 'assets/images/bs-4a.jpg' },
+        { name: 'Trắng', hex: '#EFECE6', img: 'assets/images/bs-3a.jpg' }
+      ],
+      images: ['assets/images/bs-5a.jpg', 'assets/images/bs-5b.jpg', 'assets/images/bs-5c.jpg'],
+      description: 'Mẫu quần loe đen "quốc dân" tại ROCKY DENIM với mức giá cực dễ tiếp cận. Phom ôm gọn đùi và loe nhẹ gấu quần giúp đôi chân trông dài và mảnh mai hơn hẳn.',
+      material: 'Denim đen co giãn 4 chiều nhẹ, không bám bụi vải.',
+      care: 'Giặt nước lạnh cùng nước giặt giữ màu đen.'
+    },
+    {
+      id: 'rk-bs-06',
+      sku: 'PL2659J21',
+      name: 'Quần Forge Regular Jean Unisex Red Tag',
+      category: 'ong-suong',
+      categoryName: 'Ống Suông & Boy',
+      collection: 'black-brown-tag',
+      price: 550000,
+      oldPrice: null,
+      badges: ['BEST SELLER'],
+      isNew: false,
+      isBestSeller: true,
+      sold: 612,
+      rating: 4.9,
+      reviewCount: 77,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true },
+        { label: 'XL/30', inStock: true }
+      ],
+      colors: [
+        { name: 'Classic Wash Blue', hex: '#4C647D', img: 'assets/images/bs-6a.jpg' }
+      ],
+      images: ['assets/images/bs-6a.jpg', 'assets/images/bs-6b.jpg', 'assets/images/bs-6c.jpg'],
+      description: 'Phom Regular Straight Unisex mặc đẹp cho cả nam và nữ, nổi bật với Red Tag đỏ rực phía sau và nước wash retro cổ điển chuẩn thập niên 90.',
+      material: '100% Cotton Denim nguyên bản dày 13oz bền bỉ theo năm tháng.',
+      care: 'Giặt lộn trái, phơi tự nhiên.'
+    },
+    {
+      id: 'rk-bs-07',
+      sku: 'PL2592J26',
+      name: 'Quần Boy Thụng Cobalt Tracy Wide',
+      category: 'cargo-baggy',
+      categoryName: 'Cargo & Baggy',
+      collection: 'kithys-rocky',
+      price: 780000,
+      oldPrice: 880000,
+      badges: ['HOT', '-11%'],
+      isNew: false,
+      isBestSeller: true,
+      sold: 465,
+      rating: 5.0,
+      reviewCount: 58,
+      sizes: [
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
+      ],
+      colors: [
+        { name: 'Cobalt Xanh Đậm', hex: '#283A52', img: 'assets/images/bs-7a.jpg' },
+        { name: 'Trắng', hex: '#EDEBE6', img: 'assets/images/bs-3a.jpg' }
+      ],
+      images: ['assets/images/bs-7a.jpg', 'assets/images/bs-7b.jpg', 'assets/images/bs-7c.jpg'],
+      description: 'Phom Boy thụng rộng phóng khoáng với chất vải denim đứng dáng cao cấp. Chỉ cần phối cùng áo tank top hoặc croptop ôm là ra ngay outfit đường phố chuẩn gu.',
+      material: 'Heavyweight Denim 13.5oz xử lý làm mềm bề mặt.',
+      care: 'Giặt máy nhẹ trong túi giặt, không dùng thuốc tẩy.'
+    },
+    {
+      id: 'rk-bs-08',
+      sku: 'RK26-SH08',
+      name: 'Quần Loe Shadow Vintage Flare Xám Khói',
+      category: 'quan-loe',
+      categoryName: 'Quần Loe / Flare',
+      collection: 'dirty-earth-shadow',
+      price: 620000,
       oldPrice: null,
       badges: ['HOT'],
       isNew: false,
       isBestSeller: true,
-      sold: 720,
-      rating: 4.8,
-      reviewCount: 83,
+      sold: 418,
+      rating: 4.9,
+      reviewCount: 52,
       sizes: [
-        { label: 'S', inStock: true },
-        { label: 'M', inStock: true },
-        { label: 'L', inStock: true },
-        { label: 'XL', inStock: true }
+        { label: 'XS/26', inStock: true },
+        { label: 'S/27', inStock: true },
+        { label: 'M/28', inStock: true },
+        { label: 'L/29', inStock: true }
       ],
       colors: [
-        { name: 'Xanh wash nhạt', hex: '#9FB6CE', img: 'assets/images/prod-5.jpg' }
+        { name: 'Shadow Grey Wash', hex: '#494C52', img: 'assets/images/bs-8a.jpg' }
       ],
-      images: [
-        'assets/images/prod-5.jpg',
-        'assets/images/daily-2.jpg',
-        'assets/images/prod-6.jpg'
-      ],
-      description: 'Quần jeans cạp cao phom ống đứng che khuyết điểm chân và cực kỳ dễ phối cùng cardigan, áo sơ mi hay áo thun ôm.',
-      material: '100% Cotton Denim mềm nhẹ, bền màu sau nhiều lần giặt.',
-      care: 'Lộn trái trước khi giặt, không sấy nhiệt độ cao.'
+      images: ['assets/images/bs-8a.jpg', 'assets/images/bs-8b.jpg', 'assets/images/bs-8c.jpg'],
+      description: 'Gam xám khói wash bạc ánh bóng tạo hiệu ứng chân siêu thon. Thiết kế cạp vừa gọn gàng phù hợp từ phong cách rock tối giản đến streetwear hiện đại.',
+      material: '98% Cotton, 2% Elastane êm ái, không bị chùng gối.',
+      care: 'Lộn trái khi giặt và phơi râm.'
     }
   ],
 
+  /* PHẦN 6: FEEDBACK KHÁCH HÀNG & ẢNH KOL/KOC CHỤP DAILY (8 ẢNH THẬT) */
   dailyFeedbacks: [
     {
-      handle: '@linhchi.daily',
-      role: 'KOL Style',
-      quote: '“Vải linen mát rượi, mặc đi cà phê sáng lên hình cực kỳ tôn da!”',
-      image: 'assets/images/daily-1.jpg',
-      productId: 'rk-007'
+      handle: '@mia.and.q',
+      role: 'KOL Night Out',
+      quote: '“Quần Loe Trendy Đen chụp flash đêm lên dáng cháy cực kỳ, chân dài miên man!”',
+      image: 'assets/images/fb-1.jpg',
+      productId: 'rk-bs-05'
     },
     {
-      handle: '@minhanh.ootd',
+      handle: '@cat.atelier',
       role: 'KOC Fashion',
-      quote: '“Quần ống suông của Rocky hack dáng đỉnh thật sự, mặc cả ngày không nhăn.”',
-      image: 'assets/images/daily-2.jpg',
-      productId: 'rk-008'
+      quote: '“Set Napoleon Đen mặc đi ăn tối ai cũng ngoái nhìn, phom áo đứng sang dã man.”',
+      image: 'assets/images/fb-2.jpg',
+      productId: 'rk-na-01'
     },
     {
-      handle: '@thao.ng',
+      handle: '@phuongthao.vn',
       role: 'Khách hàng 5★',
-      quote: '“Đầm satin mặc đi tiệc ai cũng hỏi mua ở đâu, đóng gói hộp chỉn chu.”',
-      image: 'assets/images/daily-3.jpg',
-      productId: 'rk-009'
+      quote: '“Quần trắng Brown Tag vải dày xịn không hề lộ, phối áo đen tối giản chuẩn gu!”',
+      image: 'assets/images/fb-3.jpg',
+      productId: 'rk-bs-03'
     },
     {
-      handle: '@han.closet',
-      role: 'KOC Review',
-      quote: '“Màu xanh phấn ở ngoài dịu mắt hơn cả ảnh, chọn đúng size M vừa in.”',
-      image: 'assets/images/prod-2.jpg',
-      productId: 'rk-002'
+      handle: '@march.noir',
+      role: 'KOL Style',
+      quote: '“Set Napoleon Trắng ngoài đời khuy sáng sắc nét, mặc lên người sang hơn hình luôn.”',
+      image: 'assets/images/fb-4.jpg',
+      productId: 'rk-na-02'
     },
     {
-      handle: '@quynhtrang.vn',
-      role: 'KOL Daily',
-      quote: '“Set blazer kem này mặc đi làm hay đi gặp đối tác đều rất sang.”',
-      image: 'assets/images/prod-1.jpg',
-      productId: 'rk-001'
+      handle: '@mie.denim',
+      role: 'KOC Daily',
+      quote: '“Đi cà phê cuối tuần chỉ cần chiếc Black Tag Wash Xanh này là có ngay bộ ảnh ưng ý.”',
+      image: 'assets/images/fb-5.jpg',
+      productId: 'rk-bs-02'
     },
     {
-      handle: '@vy.minimal',
+      handle: '@hdiem.ootd',
       role: 'Khách hàng 5★',
-      quote: '“Cardigan kẻ ngang mềm mịn không ngứa, khoác đi du lịch siêu hợp.”',
-      image: 'assets/images/prod-5.jpg',
-      productId: 'rk-005'
+      quote: '“Wild Flare cạp vát V mặc êm cực, chọn đúng size S/27 vừa khít eo luôn shop ơi.”',
+      image: 'assets/images/fb-6.jpg',
+      productId: 'rk-bs-01'
+    },
+    {
+      handle: '@nguyen.rocky',
+      role: 'ROCKY Insider',
+      quote: '“Đóng gói hộp & túi giấy ROCKY DENIM cực kỳ chỉn chu, mua lại lần 3 vẫn mê!”',
+      image: 'assets/images/fb-7.jpg',
+      productId: 'rk-na-06'
+    },
+    {
+      handle: '@yennhi.y2k',
+      role: 'KOL Streetwear',
+      quote: '“Phối áo da đen cùng quần wash Rocky & thắt lưng đỏ — đúng chuẩn chất ngầu.”',
+      image: 'assets/images/fb-8.jpg',
+      productId: 'rk-bs-06'
     }
   ],
 
   stores: [
     {
       city: 'Hồ Chí Minh',
-      name: 'ROCKY Flagship — Nguyễn Trãi',
-      address: '128 Nguyễn Trãi, P. Bến Thành, Quận 1, TP. HCM',
+      name: 'ROCKY DENIM — Tân Định Concept (Q.1)',
+      address: 'Khu vực Tân Định, Quận 1, TP. Hồ Chí Minh',
       phone: '090 123 4567',
-      hours: '09:30 – 22:00 (Hàng ngày)',
+      hours: '10:00 – 21:30 (Hàng ngày)',
       status: 'Còn hàng'
     },
     {
       city: 'Hồ Chí Minh',
-      name: 'ROCKY — Thảo Điền',
-      address: '45 Xuân Thủy, P. Thảo Điền, TP. Thủ Đức, TP. HCM',
+      name: 'ROCKY DENIM × LABID STUDIOS',
+      address: 'Trung tâm Quận 3, TP. Hồ Chí Minh',
       phone: '090 123 4568',
-      hours: '09:30 – 21:30 (Hàng ngày)',
+      hours: '10:00 – 21:30 (Hàng ngày)',
       status: 'Còn hàng'
     },
     {
-      city: 'Hà Nội',
-      name: 'ROCKY — Bà Triệu',
-      address: '215 Bà Triệu, Q. Hai Bà Trưng, Hà Nội',
+      city: 'Đà Nẵng',
+      name: 'ROCKY DENIM × AURA COMPOUND',
+      address: 'Tổ hợp Aura Compound, TP. Đà Nẵng',
       phone: '090 123 4569',
       hours: '09:30 – 22:00 (Hàng ngày)',
       status: 'Còn hàng'
     },
     {
-      city: 'Đà Nẵng',
-      name: 'ROCKY — Lê Duẩn',
-      address: '162 Lê Duẩn, Q. Hải Châu, Đà Nẵng',
-      phone: '090 123 4570',
-      hours: '09:30 – 21:30 (Hàng ngày)',
-      status: 'Sắp hết hàng'
+      city: 'Online Studio',
+      name: 'Kho Online ROCKY DENIM (Giao nhanh 2h nội thành HCM)',
+      address: 'Đặt trực tiếp tại Website nhận ưu đãi -10% khách cũ (ROCKYBACK10)',
+      phone: '090 123 4567',
+      hours: '08:30 – 22:00 (Hàng ngày)',
+      status: 'Đủ size'
     }
   ],
 
   reviews: [
     {
+      author: 'Trần Khánh Linh',
+      date: '16/12/2026',
+      rating: 5,
+      variant: 'Size S/27 • Wild Flare',
+      fit: 'Đúng kích thước',
+      comment: 'Chất denim của Rocky thực sự rất đáng tiền, cầm nặng tay mà mặc lên lại ôm gọn phần hông cực kỳ tôn dáng. Mua lần 2 nhập mã ROCKYBACK10 được giảm ngay 10% quá hời!'
+    },
+    {
       author: 'Nguyễn Minh Thư',
       date: '12/12/2026',
       rating: 5,
-      variant: 'Size M • Kem sữa',
+      variant: 'Size M/28 • Black Tag',
       fit: 'Đúng kích thước',
-      comment: 'Chất vải đẹp vượt mong đợi, đường may tỉ mỉ. Mình cao 1m60 nặng 50kg mặc size M rất vừa và thoải mái.'
-    },
-    {
-      author: 'Trần Khánh Linh',
-      date: '08/12/2026',
-      rating: 5,
-      variant: 'Size S • Xanh phấn',
-      fit: 'Đúng kích thước',
-      comment: 'Giao hàng siêu nhanh, hộp gói thơm và sang. Phom dáng tôn eo rất tinh tế, sẽ ủng hộ Rocky tiếp!'
+      comment: 'Mình cao 1m62 51kg mặc size M/28 vừa in phần eo, ống quần suông rũ cực đẹp. Hộp & túi giấy đóng gói sang như đồ hiệu.'
     },
     {
       author: 'Lê Ngọc Anh',
-      date: '02/12/2026',
-      rating: 4,
-      variant: 'Size L',
-      fit: 'Hơi rộng nhẹ',
-      comment: 'Mẫu đẹp giống hình 100%, bạn nào thích mặc ôm thì có thể cân nhắc lùi 1 size nhẹ nhé.'
+      date: '05/12/2026',
+      rating: 5,
+      variant: 'Size M • Set Napoleon Đen',
+      fit: 'Đúng kích thước',
+      comment: 'Khuy kim loại chắc chắn, đường may rất sắc sảo. Mặc đi tiệc tối lên hình sang chảnh bất chấp ánh đèn yếu!'
     }
   ]
 };

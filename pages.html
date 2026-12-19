@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thông Tin Thương Hiệu — ROCKY</title>
+  <title>Thông Tin Thương Hiệu — ROCKY DENIM</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
@@ -15,15 +15,15 @@
   <main class="container">
     <nav class="breadcrumb">
       <a href="index.html">Trang chủ</a><span>/</span>
-      <span id="page-crumb" style="color:var(--text-primary);font-weight:600;">Về Rocky</span>
+      <span id="page-crumb" style="color:#fff;font-weight:600;">Về ROCKY DENIM</span>
     </nav>
 
     <div class="content-tabs-layout">
       <aside class="side-menu-list" id="side-menu">
-        <a href="pages.html?p=about" class="side-menu-link" data-page="about">Về thương hiệu Rocky</a>
+        <a href="pages.html?p=about" class="side-menu-link" data-page="about">Về ROCKY DENIM</a>
         <a href="pages.html?p=stores" class="side-menu-link" data-page="stores">Hệ thống cửa hàng</a>
-        <a href="pages.html?p=policies" class="side-menu-link" data-page="policies">Chính sách khách hàng</a>
-        <a href="pages.html?p=contact" class="side-menu-link" data-page="contact">Liên hệ & Hỗ trợ</a>
+        <a href="pages.html?p=policies" class="side-menu-link" data-page="policies">Chính sách & Đổi trả</a>
+        <a href="pages.html?p=contact" class="side-menu-link" data-page="contact">Liên hệ & Tư vấn Size</a>
         <a href="pages.html?p=account" class="side-menu-link" data-page="account">Tài khoản thành viên</a>
         <a href="pages.html?p=wishlist" class="side-menu-link" data-page="wishlist">Sản phẩm yêu thích</a>
       </aside>
@@ -47,88 +47,94 @@
       const crumb = document.getElementById('page-crumb');
 
       if (p === 'about') {
-        crumb.textContent = 'Về thương hiệu Rocky';
+        crumb.textContent = 'Về ROCKY DENIM';
         content.innerHTML = `
-          <h1 class="page-heading">VỀ THƯƠNG HIỆU ROCKY</h1>
-          <img src="assets/images/hero-1.jpg" alt="Về Rocky" style="width:100%;border-radius:12px;margin-bottom:24px;max-height:420px;object-fit:cover;" />
-          <p style="font-size:15px;line-height:1.8;"><strong>ROCKY</strong> được sinh ra với mong muốn mang đến những thiết kế thời trang tối giản, hiện đại và giàu tính ứng dụng cho mỗi ngày. Chúng tôi đặt trọn tâm huyết vào từng đường cắt phom dáng và lựa chọn chất liệu tự nhiên mềm nhẹ như Linen, Lụa Tencel, Cotton cao cấp.</p>
-          <p style="font-size:15px;line-height:1.8;">Từ môi trường công sở thanh lịch đến những buổi cà phê dạo phố cuối tuần hay tiệc nhẹ buổi tối, mỗi bộ trang phục từ ROCKY đều giúp bạn luôn tự tin và thoải mái là chính mình.</p>
+          <div class="section-kicker">BRAND STORY</div>
+          <h1 class="page-heading">VỀ THƯƠNG HIỆU ROCKY DENIM</h1>
+          <img src="assets/images/hero-2.jpg" alt="ROCKY DENIM Editorial" style="width:100%;border-radius:6px;margin-bottom:24px;max-height:420px;object-fit:cover;border:1px solid var(--border-default);" />
+          <p style="font-size:15px;line-height:1.85;color:var(--text-secondary);"><strong style="color:#fff;">ROCKY DENIM</strong> là thương hiệu thời trang denim đương đại tập trung vào những phom dáng táo bạo, tôn đường nét cơ thể và kỹ thuật xử lý wash thủ công sắc sảo.</p>
+          <p style="font-size:15px;line-height:1.85;color:var(--text-secondary);">Từ những thiết kế làm nên tên tuổi như <strong style="color:#fff;">Wild Flare Cạp V</strong>, <strong style="color:#fff;">Set Napoleon</strong>, <strong style="color:#fff;">Black Tag / Brown Tag</strong> đến dòng <strong style="color:#fff;">Raw Stitch Noir</strong> mới nhất — mỗi chiếc quần ROCKY đều được hoàn thiện với tiêu chuẩn chất liệu dày dặn và mác da biểu tượng đầy khí chất.</p>
         `;
       } else if (p === 'stores') {
         crumb.textContent = 'Hệ thống cửa hàng';
         content.innerHTML = `
-          <h1 class="page-heading">HỆ THỐNG CỬA HÀNG ROCKY</h1>
+          <div class="section-kicker">STORE LOCATOR</div>
+          <h1 class="page-heading">HỆ THỐNG CỬA HÀNG ROCKY DENIM</h1>
           ${ROCKY_DATA.stores.map(s => `
             <div class="store-card">
               <div>
                 <div style="font-family:var(--font-heading);font-weight:800;font-size:14px;">${s.name}</div>
                 <div style="font-size:13px;color:var(--text-secondary);margin-top:4px;">${s.address}</div>
-                <div style="font-size:13px;color:var(--text-secondary);">Hotline: <strong>${s.phone}</strong> • ${s.hours}</div>
+                <div style="font-size:13px;color:var(--text-secondary);">Hotline: <strong style="color:#fff;">${s.phone}</strong> • ${s.hours}</div>
               </div>
-              <a href="tel:${s.phone.replace(/\s/g, '')}" class="btn btn-outline">Gọi cửa hàng</a>
+              <a href="tel:${s.phone.replace(/\s/g, '')}" class="btn btn-outline">Gọi ngay</a>
             </div>
           `).join('')}
         `;
       } else if (p === 'policies') {
-        crumb.textContent = 'Chính sách khách hàng';
+        crumb.textContent = 'Chính sách & Đổi trả';
         content.innerHTML = `
+          <div class="section-kicker">CUSTOMER CARE</div>
           <h1 class="page-heading">CHÍNH SÁCH KHÁCH HÀNG</h1>
-          <div style="display:grid;gap:20px;">
-            <div style="padding:20px;border:1px solid var(--border-default);border-radius:8px;">
-              <h3 style="font-family:var(--font-heading);margin:0 0 8px;">1. Chính sách đổi / trả trong 15 ngày</h3>
-              <p style="margin:0;color:var(--text-secondary);">Khách hàng được đổi size, đổi mẫu hoặc hoàn trả trong vòng 15 ngày kể từ ngày nhận hàng với điều kiện sản phẩm còn nguyên tem mác, chưa qua giặt tẩy.</p>
+          <div style="display:grid;gap:16px;">
+            <div style="padding:20px;background:var(--bg-elevated);border:1px solid var(--border-default);border-radius:6px;">
+              <h3 style="font-family:var(--font-heading);margin:0 0 8px;">1. Đặc quyền Khách hàng cũ — THE RETURN CLUB (-10%)</h3>
+              <p style="margin:0;color:var(--text-secondary);">Khách hàng đã từng phát sinh đơn hàng tại ROCKY DENIM (Shopee, TikTok, Instagram hoặc Cửa hàng) khi đặt mua trực tiếp tại Website được giảm ngay 10% (mã <strong style="color:#fff;">ROCKYBACK10</strong>) cho đơn từ 500,000₫ kèm miễn phí vận chuyển.</p>
             </div>
-            <div style="padding:20px;border:1px solid var(--border-default);border-radius:8px;">
-              <h3 style="font-family:var(--font-heading);margin:0 0 8px;">2. Chính sách giao hàng & Miễn phí vận chuyển</h3>
-              <p style="margin:0;color:var(--text-secondary);">Miễn phí giao hàng toàn quốc cho mọi đơn từ 500,000₫. Nội thành giao nhanh 1–2 ngày, tỉnh thành khác 2–4 ngày làm việc.</p>
+            <div style="padding:20px;background:var(--bg-elevated);border:1px solid var(--border-default);border-radius:6px;">
+              <h3 style="font-family:var(--font-heading);margin:0 0 8px;">2. Chính sách đổi size linh hoạt trong 15 ngày</h3>
+              <p style="margin:0;color:var(--text-secondary);">Hỗ trợ đổi size/đổi mẫu trong vòng 15 ngày từ khi nhận hàng với điều kiện quần/áo còn nguyên tag, chưa cắt khuy và chưa qua giặt tẩy.</p>
             </div>
-            <div style="padding:20px;border:1px solid var(--border-default);border-radius:8px;">
-              <h3 style="font-family:var(--font-heading);margin:0 0 8px;">3. Chính sách tích điểm 5% thành viên</h3>
-              <p style="margin:0;color:var(--text-secondary);">Mỗi đơn hàng thành công được tích ngay 5% giá trị thành điểm thưởng quy đổi trực tiếp cho lần mua kế tiếp.</p>
+            <div style="padding:20px;background:var(--bg-elevated);border:1px solid var(--border-default);border-radius:6px;">
+              <h3 style="font-family:var(--font-heading);margin:0 0 8px;">3. Giao hàng & Kiểm hàng toàn quốc</h3>
+              <p style="margin:0;color:var(--text-secondary);">Miễn phí vận chuyển cho đơn từ 800,000₫. Nội thành TP.HCM giao hỏa tốc trong 2–4 giờ; các tỉnh thành khác 2–4 ngày làm việc.</p>
             </div>
           </div>
         `;
       } else if (p === 'contact') {
-        crumb.textContent = 'Liên hệ & Hỗ trợ';
+        crumb.textContent = 'Liên hệ & Tư vấn Size';
         content.innerHTML = `
-          <h1 class="page-heading">LIÊN HỆ VỚI ROCKY</h1>
-          <p style="color:var(--text-secondary);margin-bottom:20px;">Đội ngũ CSKH của ROCKY luôn sẵn sàng hỗ trợ bạn từ 09:00 – 22:00 hàng ngày.</p>
+          <div class="section-kicker">SUPPORT DESK</div>
+          <h1 class="page-heading">LIÊN HỆ TƯ VẤN SIZE ROCKY</h1>
+          <p style="color:var(--text-secondary);margin-bottom:20px;">Gửi chiều cao, cân nặng và vòng eo/mông để stylist ROCKY DENIM tư vấn đúng size chuẩn form nhất cho bạn.</p>
           <form id="contact-form" style="display:grid;gap:14px;max-width:520px;">
-            <input type="text" required placeholder="Họ và tên của bạn" style="height:42px;padding:0 14px;border:1px solid var(--border-default);border-radius:4px;" />
-            <input type="tel" required placeholder="Số điện thoại" style="height:42px;padding:0 14px;border:1px solid var(--border-default);border-radius:4px;" />
-            <textarea rows="4" required placeholder="Nội dung cần tư vấn (chọn size, đơn hàng, hợp tác...)" style="padding:12px 14px;border:1px solid var(--border-default);border-radius:4px;"></textarea>
-            <button type="submit" class="btn btn-dark" style="width:fit-content;">Gửi yêu cầu hỗ trợ</button>
+            <input type="text" required class="dark-input" placeholder="Họ và tên của bạn" />
+            <input type="tel" required class="dark-input" placeholder="Số điện thoại / Zalo" />
+            <textarea rows="4" required class="dark-input" style="height:auto;padding:12px 14px;" placeholder="Chiều cao, cân nặng, mẫu quần bạn đang quan tâm..."></textarea>
+            <button type="submit" class="btn btn-primary" style="width:fit-content;">Gửi yêu cầu tư vấn</button>
           </form>
         `;
         document.getElementById('contact-form').addEventListener('submit', (e) => {
           e.preventDefault();
           e.target.reset();
-          ROCKY_APP.showSimpleToast('Đã gửi thông tin liên hệ! ROCKY sẽ phản hồi bạn sớm nhất.');
+          ROCKY_APP.showSimpleToast('Đã gửi yêu cầu! Stylist ROCKY DENIM sẽ liên hệ tư vấn sớm nhất.');
         });
       } else if (p === 'account') {
         crumb.textContent = 'Tài khoản thành viên';
         content.innerHTML = `
+          <div class="section-kicker">ROCKY INSIDER</div>
           <h1 class="page-heading">ĐĂNG NHẬP / ĐĂNG KÝ</h1>
-          <form id="login-form" style="max-width:420px;display:grid;gap:14px;padding:24px;border:1px solid var(--border-default);border-radius:8px;">
-            <input type="email" required placeholder="Email hoặc Số điện thoại" style="height:42px;padding:0 14px;border:1px solid var(--border-default);border-radius:4px;" />
-            <input type="password" required placeholder="Mật khẩu" style="height:42px;padding:0 14px;border:1px solid var(--border-default);border-radius:4px;" />
-            <button type="submit" class="btn btn-dark" style="height:44px;">Đăng nhập</button>
-            <button type="button" class="btn btn-outline-dark" onclick="ROCKY_APP.showSimpleToast('Tính năng Đăng nhập nhanh Facebook / Google')">Đăng nhập với Google / Facebook</button>
+          <form id="login-form" style="max-width:440px;display:grid;gap:14px;padding:24px;background:var(--bg-elevated);border:1px solid var(--border-default);border-radius:6px;">
+            <input type="text" required class="dark-input" placeholder="Số điện thoại khách cũ hoặc Email" />
+            <input type="password" required class="dark-input" placeholder="Mật khẩu" />
+            <button type="submit" class="btn btn-primary" style="height:44px;">Đăng nhập ROCKY Insider</button>
+            <button type="button" class="btn btn-outline-dark" onclick="ROCKY_APP.showSimpleToast('Tính năng Đăng nhập nhanh Google / Facebook')">Đăng nhập với Google / Facebook</button>
           </form>
         `;
         document.getElementById('login-form').addEventListener('submit', (e) => {
           e.preventDefault();
-          ROCKY_APP.showSimpleToast('Đăng nhập demo thành công!');
+          ROCKY_APP.showSimpleToast('Đăng nhập demo thành công! Đã mở khóa ưu đãi khách cũ -10% (ROCKYBACK10).');
         });
       } else if (p === 'wishlist') {
         crumb.textContent = 'Sản phẩm yêu thích';
         const ids = ROCKY_APP.getWishlist();
         const items = ROCKY_DATA.products.filter(item => ids.includes(item.id));
         content.innerHTML = `
+          <div class="section-kicker">SAVED ITEMS</div>
           <h1 class="page-heading">SẢN PHẨM YÊU THÍCH (${items.length})</h1>
           ${items.length
             ? `<div class="collection-grid cols-4">${items.map(i => ROCKY_APP.renderProductCard(i)).join('')}</div>`
-            : `<p style="color:var(--text-secondary);">Bạn chưa lưu sản phẩm yêu thích nào. Hãy nhấn biểu tượng ♡ trên thẻ sản phẩm để lưu lại nhé!</p><a href="collections.html" class="btn btn-primary" style="margin-top:12px;">Xem sản phẩm ngay</a>`}
+            : `<p style="color:var(--text-secondary);">Bạn chưa lưu sản phẩm yêu thích nào. Nhấn biểu tượng ♡ trên sản phẩm để lưu lại nhé!</p><a href="collections.html" class="btn btn-primary" style="margin-top:12px;">Khám phá sản phẩm ngay</a>`}
         `;
       }
     });

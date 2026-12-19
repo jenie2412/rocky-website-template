@@ -3,34 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Danh Mục Sản Phẩm — ROCKY</title>
+  <title>Danh Mục Sản Phẩm — ROCKY DENIM</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
   <div id="site-header-mount"></div>
 
   <main class="container">
-    <!-- Breadcrumb chuẩn SEO -->
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="index.html">Trang chủ</a>
       <span>/</span>
       <a href="collections.html">Sản phẩm</a>
       <span>/</span>
-      <span id="crumb-current" style="color:var(--text-primary);font-weight:600;">Tất cả sản phẩm</span>
+      <span id="crumb-current" style="color:#fff;font-weight:600;">Tất cả sản phẩm</span>
     </nav>
 
-    <h1 class="page-heading" id="collection-heading">TẤT CẢ SẢN PHẨM</h1>
+    <h1 class="page-heading" id="collection-heading">TẤT CẢ SẢN PHẨM ROCKY DENIM</h1>
 
-    <!-- Thanh Toolbar pastel ngang như OLV -->
     <div class="collection-toolbar">
       <div class="toolbar-count" id="collection-count">ALL (0)</div>
       <div class="toolbar-controls">
         <button type="button" class="toolbar-btn" id="open-filter-btn">
           <span>Filter</span>
-          <span id="filter-active-badge" style="display:none;background:var(--brand-primary);color:#fff;padding:1px 6px;border-radius:99px;font-size:10px;">0</span>
+          <span id="filter-active-badge" style="display:none;background:var(--accent-crimson);color:#fff;padding:1px 6px;border-radius:99px;font-size:10px;">0</span>
         </button>
 
         <select id="sort-select" class="sort-select" aria-label="Sắp xếp sản phẩm">
@@ -41,7 +39,6 @@
           <option value="in-stock">Sản phẩm còn hàng</option>
         </select>
 
-        <!-- Toggle 5 cột / 4 cột Desktop -->
         <div class="grid-toggle-group" role="group" aria-label="Đổi số cột lưới">
           <button type="button" class="grid-toggle-btn active" data-cols="5">5 cột</button>
           <button type="button" class="grid-toggle-btn" data-cols="4">4 cột</button>
@@ -49,13 +46,10 @@
       </div>
     </div>
 
-    <div class="active-filters" id="active-filters"></div>
-
-    <!-- Lưới sản phẩm -->
     <div class="collection-grid" id="collection-grid"></div>
   </main>
 
-  <!-- Filter Drawer (4 nhóm Accordion + Đặt lại / Áp dụng) -->
+  <!-- Filter Drawer (4 nhóm Accordion chuẩn danh mục ROCKY DENIM) -->
   <aside class="drawer-panel right" id="filter-drawer" aria-label="Bộ lọc sản phẩm">
     <div class="drawer-header">
       <h3 class="drawer-title">BỘ LỌC SẢN PHẨM</h3>
@@ -64,27 +58,30 @@
     <div class="drawer-body">
       <div class="accordion-group">
         <button type="button" class="accordion-trigger" data-acc>
-          <span>Danh mục</span><span>−</span>
+          <span>Dòng sản phẩm</span><span>−</span>
         </button>
         <div class="accordion-content">
-          <label><input type="checkbox" name="f-cat" value="dam" /> Đầm</label>
-          <label><input type="checkbox" name="f-cat" value="ao" /> Áo / Cardigan</label>
-          <label><input type="checkbox" name="f-cat" value="chan-vay" /> Chân váy</label>
-          <label><input type="checkbox" name="f-cat" value="quan" /> Quần</label>
-          <label><input type="checkbox" name="f-cat" value="set-do" /> Set đồ</label>
+          <label><input type="checkbox" name="f-cat" value="quan-loe" /> Quần Loe / Flare</label>
+          <label><input type="checkbox" name="f-cat" value="ong-suong" /> Ống Suông & Boy</label>
+          <label><input type="checkbox" name="f-cat" value="cargo-baggy" /> Cargo & Baggy</label>
+          <label><input type="checkbox" name="f-cat" value="set-ao" /> Set Napoleon & Jacket</label>
+          <label><input type="checkbox" name="f-cat" value="jorts-short" /> Jorts & Short</label>
         </div>
       </div>
 
       <div class="accordion-group">
         <button type="button" class="accordion-trigger" data-acc>
-          <span>Kích cỡ</span><span>−</span>
+          <span>Kích cỡ (Size Denim)</span><span>−</span>
         </button>
         <div class="accordion-content" style="flex-direction:row;flex-wrap:wrap;gap:8px;">
-          <label class="filter-tag"><input type="checkbox" name="f-size" value="FS" /> FS</label>
+          <label class="filter-tag"><input type="checkbox" name="f-size" value="XS/26" /> XS/26</label>
+          <label class="filter-tag"><input type="checkbox" name="f-size" value="S/27" /> S/27</label>
+          <label class="filter-tag"><input type="checkbox" name="f-size" value="M/28" /> M/28</label>
+          <label class="filter-tag"><input type="checkbox" name="f-size" value="L/29" /> L/29</label>
+          <label class="filter-tag"><input type="checkbox" name="f-size" value="XL/30" /> XL/30</label>
           <label class="filter-tag"><input type="checkbox" name="f-size" value="S" /> S</label>
           <label class="filter-tag"><input type="checkbox" name="f-size" value="M" /> M</label>
           <label class="filter-tag"><input type="checkbox" name="f-size" value="L" /> L</label>
-          <label class="filter-tag"><input type="checkbox" name="f-size" value="XL" /> XL</label>
         </div>
       </div>
 
@@ -93,10 +90,10 @@
           <span>Bộ sưu tập</span><span>−</span>
         </button>
         <div class="accordion-content">
-          <label><input type="checkbox" name="f-col" value="soft-radiance" /> Soft Radiance</label>
-          <label><input type="checkbox" name="f-col" value="modern-tailoring" /> Modern Tailoring</label>
-          <label><input type="checkbox" name="f-col" value="daily-chic" /> Rocky Daily</label>
-          <label><input type="checkbox" name="f-col" value="evening-muse" /> Evening Muse</label>
+          <label><input type="checkbox" name="f-col" value="kithys-rocky" /> KITHYS × ROCKY</label>
+          <label><input type="checkbox" name="f-col" value="noir-stitch-lab" /> NOIR STITCH LAB</label>
+          <label><input type="checkbox" name="f-col" value="dirty-earth-shadow" /> DIRTY EARTH & SHADOW</label>
+          <label><input type="checkbox" name="f-col" value="black-brown-tag" /> SIGNATURE TAG SERIES</label>
         </div>
       </div>
 
@@ -106,15 +103,15 @@
         </button>
         <div class="accordion-content">
           <label><input type="radio" name="f-price" value="all" checked /> Tất cả mức giá</label>
-          <label><input type="radio" name="f-price" value="under-600" /> Dưới 600,000₫</label>
-          <label><input type="radio" name="f-price" value="600-900" /> 600,000₫ – 900,000₫</label>
-          <label><input type="radio" name="f-price" value="over-900" /> Trên 900,000₫</label>
+          <label><input type="radio" name="f-price" value="under-550" /> Dưới 550,000₫</label>
+          <label><input type="radio" name="f-price" value="550-750" /> 550,000₫ – 750,000₫</label>
+          <label><input type="radio" name="f-price" value="over-750" /> Trên 750,000₫</label>
         </div>
       </div>
     </div>
     <div class="drawer-footer" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
       <button type="button" class="btn btn-outline-dark" id="filter-reset">Đặt lại</button>
-      <button type="button" class="btn btn-dark" id="filter-apply">Áp dụng</button>
+      <button type="button" class="btn btn-primary" id="filter-apply">Áp dụng</button>
     </div>
   </aside>
 
@@ -140,14 +137,14 @@
       };
 
       const titles = {
-        'new-arrival': 'New Arrival — Hàng Mới Về',
-        'best-seller': 'Best Seller — Bán Chạy Nhất',
-        'sale': 'Chương Trình Khuyến Mãi',
-        'dam': 'Đầm Thiết Kế',
-        'ao': 'Áo & Cardigan',
-        'chan-vay': 'Chân Váy',
-        'quan': 'Quần',
-        'set-do': 'Set Đồ Phối Sẵn'
+        'new-arrival': 'New Arrival — Archive \'26',
+        'best-seller': 'Top Best Sellers — ROCKY DENIM',
+        'sale': 'Ưu Đãi Độc Quyền Website',
+        'quan-loe': 'Quần Loe / Flare',
+        'ong-suong': 'Quần Ống Suông & Boy',
+        'cargo-baggy': 'Cargo & Baggy Denim',
+        'set-ao': 'Set Napoleon & Áo Jacket',
+        'jorts-short': 'Jorts & Short Denim'
       };
 
       if (initialCat) {
@@ -166,7 +163,7 @@
       }
 
       function renderList() {
-        let heading = 'Tất cả sản phẩm';
+        let heading = 'Tất cả sản phẩm ROCKY DENIM';
         if (state.query) heading = `Kết quả tìm kiếm: "${state.query}"`;
         else if (state.special) heading = titles[state.special];
         else if (state.cats.length === 1 && titles[state.cats[0]]) heading = titles[state.cats[0]];
@@ -182,7 +179,7 @@
 
         if (state.query) {
           const q = state.query.toLowerCase();
-          items = items.filter(p => p.name.toLowerCase().includes(q) || p.categoryName.toLowerCase().includes(q));
+          items = items.filter(p => p.name.toLowerCase().includes(q) || p.categoryName.toLowerCase().includes(q) || p.sku.toLowerCase().includes(q));
         }
         if (state.special === 'new-arrival') items = items.filter(p => p.isNew);
         if (state.special === 'best-seller') items = items.filter(p => p.isBestSeller);
@@ -192,9 +189,9 @@
         if (state.sizes.length) {
           items = items.filter(p => p.sizes.some(s => state.sizes.includes(s.label) && s.inStock));
         }
-        if (state.price === 'under-600') items = items.filter(p => p.price < 600000);
-        if (state.price === '600-900') items = items.filter(p => p.price >= 600000 && p.price <= 900000);
-        if (state.price === 'over-900') items = items.filter(p => p.price > 900000);
+        if (state.price === 'under-550') items = items.filter(p => p.price < 550000);
+        if (state.price === '550-750') items = items.filter(p => p.price >= 550000 && p.price <= 750000);
+        if (state.price === 'over-750') items = items.filter(p => p.price > 750000);
 
         if (state.sort === 'best-seller') items.sort((a, b) => b.sold - a.sold);
         if (state.sort === 'price-asc') items.sort((a, b) => a.price - b.price);
@@ -211,7 +208,7 @@
         const grid = document.getElementById('collection-grid');
         if (!items.length) {
           grid.innerHTML = `
-            <div style="grid-column:1/-1;text-align:center;padding:56px 20px;border:1px dashed var(--border-default);border-radius:8px;">
+            <div style="grid-column:1/-1;text-align:center;padding:56px 20px;border:1px dashed var(--border-default);border-radius:6px;">
               <p style="margin:0 0 16px;color:var(--text-secondary);">Chưa có sản phẩm phù hợp với điều kiện lọc hiện tại.</p>
               <button type="button" class="btn btn-primary" id="empty-reset-btn">Xóa toàn bộ bộ lọc</button>
             </div>
@@ -250,13 +247,8 @@
       });
 
       document.getElementById('filter-reset').addEventListener('click', resetAll);
+      document.getElementById('sort-select').addEventListener('change', (e) => { state.sort = e.target.value; renderList(); });
 
-      document.getElementById('sort-select').addEventListener('change', (e) => {
-        state.sort = e.target.value;
-        renderList();
-      });
-
-      // Toggle 5 cột / 4 cột
       document.querySelectorAll('.grid-toggle-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.grid-toggle-btn').forEach(b => b.classList.remove('active'));
@@ -265,7 +257,6 @@
         });
       });
 
-      // Filter Accordions
       document.querySelectorAll('[data-acc]').forEach(btn => {
         btn.addEventListener('click', () => {
           const group = btn.closest('.accordion-group');

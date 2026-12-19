@@ -3,22 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ROCKY — Thời Trang Thanh Lịch Hiện Đại | Template Chính Thức</title>
-  <meta name="description" content="Website mẫu thương hiệu ROCKY theo chuẩn UX/UI: Ảnh bìa, New Arrival tự chạy ngang, Banner Khuyến mãi/BST mới, Bộ sưu tập, Best Seller, Feedback KOL/KOC Daily và Footer." />
+  <title>ROCKY DENIM — Raw Silhouettes & Dark Street Couture</title>
+  <meta name="description" content="ROCKY DENIM — Thương hiệu thời trang denim mang phong cách tối giản, sắc lạnh và bản lĩnh. New Arrival Archive '26, Wild Flare, Napoleon Noir, Black Tag & Brown Tag." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
-  <!-- Header & Announcement Bar -->
   <div id="site-header-mount"></div>
 
   <main>
     <!-- ================================================================
-         PHẦN 1: ẢNH BÌA (HERO BANNER SLIDER)
+         PHẦN 1: ẢNH BÌA (HERO BANNER SLIDER — TONE TỐI, NGẦU, SANG)
          ================================================================ -->
-    <section class="hero-section" aria-label="Ảnh bìa chiến dịch">
+    <section class="hero-section" aria-label="Ảnh bìa chiến dịch ROCKY DENIM">
       <div class="hero-slides" id="hero-slides"></div>
       <button type="button" class="hero-arrow prev" id="hero-prev" aria-label="Slide trước">‹</button>
       <button type="button" class="hero-arrow next" id="hero-next" aria-label="Slide sau">›</button>
@@ -26,14 +25,15 @@
     </section>
 
     <!-- ================================================================
-         PHẦN 2: NEW ARRIVAL — HÀNG MỚI VỀ (TỰ ĐỘNG CHẠY NGANG NHƯ OLV)
+         PHẦN 2: NEW ARRIVAL (ẢNH TỪ PREVIEW — TỰ ĐỘNG CHẠY NGANG)
          ================================================================ -->
     <section class="home-section" aria-label="New Arrival">
       <div class="container">
         <div class="section-header">
           <div>
+            <div class="section-kicker">PREVIEW DROP · ARCHIVE '26</div>
             <h2 class="section-title">New Arrival — Hàng Mới Về</h2>
-            <p class="section-subtitle">Thiết kế mới nhất từ ROCKY • Di chuột vào ảnh để xem góc chụp thứ 2 và chọn nhanh kích cỡ</p>
+            <p class="section-subtitle">Di chuột vào ảnh để xem góc chụp thứ 2 và chọn nhanh size (XS/26 – L/29)</p>
           </div>
           <div class="section-actions">
             <div class="carousel-controls">
@@ -51,38 +51,58 @@
     </section>
 
     <!-- ================================================================
-         PHẦN 3: BANNER KHUYẾN MÃI / HÌNH ẢNH BỘ SƯU TẬP MỚI (50/50)
+         PHẦN 3: BANNER CTKM KHÁCH CŨ -10% & HÌNH ẢNH BST MỚI (50/50 DARK)
          ================================================================ -->
-    <section class="split-banner-section" aria-label="Chương trình khuyến mãi và Bộ sưu tập mới">
+    <section class="split-banner-section" id="loyalty-promo" aria-label="Ưu đãi khách hàng cũ và Bộ sưu tập mới">
       <div class="split-banner-grid">
-        <a href="collections.html?cat=sale" class="split-banner-item">
-          <img src="assets/images/daily-3.jpg" alt="Chương trình khuyến mãi Rocky" loading="lazy" />
+        <!-- Trái: CTKM Giảm 10% khách hàng cũ khi mua tại Website -->
+        <div class="split-banner-item">
+          <img src="assets/images/promo-loyalty.jpg" alt="Chương trình ưu đãi khách hàng cũ giảm 10% tại Website ROCKY DENIM" loading="lazy" />
           <div class="split-banner-overlay">
-            <span class="split-banner-tag">Ưu Đãi Độc Quyền Website</span>
-            <h2 class="split-banner-title">Chương Trình Khuyến Mãi</h2>
-            <span class="split-banner-link">Xem ưu đãi lên đến 50% →</span>
+            <div class="promo-card-glass">
+              <span class="split-banner-tag">WEB EXCLUSIVE · LOYALTY PRIVILEGE</span>
+              <h2 class="split-banner-title">THE RETURN CLUB — GIẢM 10% KHÁCH HÀNG CŨ</h2>
+              <p class="split-banner-desc">
+                Đặc quyền dành riêng cho khách đã từng mua sắm tại ROCKY DENIM (Shopee / Cửa hàng / Website). Giảm trực tiếp <strong>10%</strong> cho đơn từ <strong>500,000₫</strong> + Miễn phí vận chuyển toàn quốc.
+              </p>
+              <div class="voucher-pill-row">
+                <button type="button" class="voucher-code-btn" data-copy-code="ROCKYBACK10" title="Bấm để sao chép mã">
+                  <span>MÃ: ROCKYBACK10</span>
+                  <span style="font-size:10px;opacity:0.85;">SAO CHÉP</span>
+                </button>
+                <a href="collections.html" class="btn btn-primary">Mua Ngay →</a>
+              </div>
+            </div>
           </div>
-        </a>
+        </div>
+
+        <!-- Phải: Hình ảnh BST mới -->
         <a href="lookbook.html" class="split-banner-item">
-          <img src="assets/images/hero-2.jpg" alt="Hình ảnh bộ sưu tập mới Rocky" loading="lazy" />
+          <img src="assets/images/promo-newcol.jpg" alt="Hình ảnh bộ sưu tập mới Midnight Stitch của ROCKY DENIM" loading="lazy" />
           <div class="split-banner-overlay">
-            <span class="split-banner-tag">New Collection 2026</span>
-            <h2 class="split-banner-title">Soft Radiance Lookbook</h2>
-            <span class="split-banner-link">Khám phá bộ sưu tập mới →</span>
+            <div style="max-width:480px;">
+              <span class="split-banner-tag">NEW CAMPAIGN · COUPLE ARCHIVE</span>
+              <h2 class="split-banner-title">MIDNIGHT STITCH & RAW DENIM</h2>
+              <p class="split-banner-desc">
+                Chất liệu Raw Denim đen tuyền, đường chỉ nổi tương phản và Red Tag sắc lẹm — dấu ấn không thể nhầm lẫn của ROCKY DENIM.
+              </p>
+              <span class="split-banner-link">Khám phá Lookbook mới →</span>
+            </div>
           </div>
         </a>
       </div>
     </section>
 
     <!-- ================================================================
-         PHẦN 4: MỤC CÁC BỘ SƯU TẬP ROCKY ĐANG CÓ
+         PHẦN 4: MỤC CÁC BỘ SƯU TẬP ROCKY ĐANG CÓ (ẢNH TỪ CÁC FOLDER KHÁC)
          ================================================================ -->
-    <section class="home-section" aria-label="Các bộ sưu tập của Rocky">
+    <section class="home-section" aria-label="Các bộ sưu tập của ROCKY DENIM">
       <div class="container">
         <div class="section-header">
           <div>
+            <div class="section-kicker">CURATED ARCHIVES</div>
             <h2 class="section-title">Bộ Sưu Tập Của Rocky</h2>
-            <p class="section-subtitle">Khám phá dấu ấn phong cách qua từng chủ đề thiết kế</p>
+            <p class="section-subtitle">Khám phá các dòng thiết kế chủ lực định hình cá tính ROCKY DENIM</p>
           </div>
           <a href="lookbook.html" class="section-more">Xem chi tiết →</a>
         </div>
@@ -92,14 +112,15 @@
     </section>
 
     <!-- ================================================================
-         PHẦN 5: SẢN PHẨM BEST SELLER (TỰ ĐỘNG CHẠY NGANG)
+         PHẦN 5: SẢN PHẨM BEST SELLER THỰC TẾ (TỰ ĐỘNG CHẠY NGANG)
          ================================================================ -->
-    <section class="home-section subtle-bg" aria-label="Sản phẩm Best Seller">
+    <section class="home-section subtle-bg" aria-label="Sản phẩm Best Seller ROCKY DENIM">
       <div class="container">
         <div class="section-header">
           <div>
-            <h2 class="section-title">Best Seller — Được Yêu Thích Nhất</h2>
-            <p class="section-subtitle">Những thiết kế bán chạy hàng đầu luôn được săn đón tại ROCKY</p>
+            <div class="section-kicker">MOST WANTED · TOP RANKED</div>
+            <h2 class="section-title">Best Seller — Bán Chạy Nhất</h2>
+            <p class="section-subtitle">Những mẫu quần denim bán chạy nhất tại ROCKY: Wild Flare, Black Tag, Brown Tag, Patchy & Trendy</p>
           </div>
           <div class="section-actions">
             <div class="carousel-controls">
@@ -117,14 +138,15 @@
     </section>
 
     <!-- ================================================================
-         PHẦN 6: FEEDBACK KHÁCH HÀNG & ẢNH KOL/KOC CHỤP DAILY (TỰ CHẠY NGANG)
+         PHẦN 6: FEEDBACK KHÁCH HÀNG & KOL/KOC CHỤP DAILY (TỰ CHẠY NGANG)
          ================================================================ -->
     <section class="home-section" aria-label="Feedback khách hàng và KOL/KOC Daily">
       <div class="container">
         <div class="section-header">
           <div>
+            <div class="section-kicker">SEEN IN ROCKY · REAL FEEDBACK</div>
             <h2 class="section-title">Rocky Daily — Feedback & KOL/KOC</h2>
-            <p class="section-subtitle">Cảm hứng phối đồ mỗi ngày từ khách hàng và KOL/KOC • Nhấn vào ảnh để xem ngay sản phẩm mẫu mặc</p>
+            <p class="section-subtitle">Hình ảnh mặc thực tế từ khách hàng & KOL/KOC • Chạm vào ảnh để xem đúng mẫu quần đang mặc</p>
           </div>
           <div class="section-actions">
             <div class="carousel-controls">
@@ -144,16 +166,14 @@
     </section>
   </main>
 
-  <!-- ================================================================
-       PHẦN 7: THÔNG TIN CHÂN TRANG (FOOTER 4 CỘT) & FLOATING WIDGET
-       ================================================================ -->
+  <!-- PHẦN 7: THÔNG TIN CHÂN TRANG (FOOTER 4 CỘT) -->
   <div id="site-footer-mount"></div>
 
   <script src="assets/js/data.js"></script>
   <script src="assets/js/app.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      // 1. Render Hero Banner Slider
+      // 1. Hero Banner Slider
       const slidesEl = document.getElementById('hero-slides');
       const dotsEl = document.getElementById('hero-dots');
       const slides = ROCKY_DATA.heroSlides;
@@ -168,7 +188,10 @@
                 <div class="hero-eyebrow">${s.eyebrow}</div>
                 <h1 class="hero-title">${s.title}</h1>
                 <p class="hero-desc">${s.desc}</p>
-                <a href="${s.ctaHref}" class="btn hero-cta">${s.ctaText} →</a>
+                <div class="hero-cta-group">
+                  <a href="${s.ctaHref}" class="btn btn-primary">${s.ctaText} →</a>
+                  ${s.secondaryText ? `<a href="${s.secondaryHref}" class="btn btn-outline">${s.secondaryText}</a>` : ''}
+                </div>
               </div>
             </div>
           </div>
@@ -191,9 +214,9 @@
         const btn = e.target.closest('[data-slide]');
         if (btn) goSlide(Number(btn.dataset.slide));
       });
-      setInterval(() => goSlide(currentSlide + 1), 6000);
+      setInterval(() => goSlide(currentSlide + 1), 6500);
 
-      // 2. Render Phần 2 — New Arrival (Tự chạy ngang)
+      // 2. Phần 2 — New Arrival (Tự chạy ngang)
       const newItems = ROCKY_DATA.products.filter(p => p.isNew);
       document.getElementById('new-arrival-track').innerHTML = newItems
         .map(p => ROCKY_APP.renderProductCard(p))
@@ -204,7 +227,7 @@
         nextBtnId: 'new-next'
       });
 
-      // 4. Render Phần 4 — Các Bộ Sưu Tập Rocky đang có
+      // 4. Phần 4 — Các Bộ Sưu Tập của ROCKY
       document.getElementById('home-collections-grid').innerHTML =
         ROCKY_DATA.collections.map(c => `
           <a href="collections.html?col=${c.id}" class="collection-poster">
@@ -218,13 +241,13 @@
           </a>
         `).join('') + `
           <a href="lookbook.html" class="collection-all-card">
-            <span style="font-size:26px;">→</span>
+            <span style="font-size:26px;color:var(--accent-crimson);">→</span>
             <span>Tất Cả Bộ Sưu Tập</span>
-            <small style="color:var(--text-secondary)">Khám phá trọn bộ lookbook Rocky</small>
+            <small style="color:var(--text-secondary)">Xem trọn bộ Archive Lookbook</small>
           </a>
         `;
 
-      // 5. Render Phần 5 — Best Seller (Tự chạy ngang)
+      // 5. Phần 5 — Best Seller (Tự chạy ngang)
       const bestItems = ROCKY_DATA.products.filter(p => p.isBestSeller);
       document.getElementById('bestseller-track').innerHTML = bestItems
         .map(p => ROCKY_APP.renderProductCard(p))
@@ -235,12 +258,12 @@
         nextBtnId: 'best-next'
       });
 
-      // 6. Render Phần 6 — Feedback & KOL/KOC Daily (Tự chạy ngang + Progress Bar)
+      // 6. Phần 6 — Feedback & KOL/KOC Daily (Tự chạy ngang + Progress Bar)
       document.getElementById('daily-track').innerHTML = ROCKY_DATA.dailyFeedbacks.map(item => `
         <a href="product.html?id=${item.productId}" class="daily-card">
           <img src="${item.image}" alt="${item.handle}" loading="lazy" />
           <div class="daily-overlay">
-            <div class="daily-handle">${item.handle} • ${item.role}</div>
+            <div class="daily-handle">${item.handle} · ${item.role}</div>
             <div class="daily-quote">${item.quote}</div>
             <span class="daily-shop-tag">Xem sản phẩm mặc →</span>
           </div>
